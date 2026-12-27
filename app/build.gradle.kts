@@ -11,11 +11,12 @@ plugins {
 }
 
 val keystorePropertiesFile = rootProject.file("keystore.properties")
-val keystoreProperties = Properties().apply {
-    if (keystorePropertiesFile.exists()) {
-        keystorePropertiesFile.inputStream().use { load(it) }
+val keystoreProperties =
+    Properties().apply {
+        if (keystorePropertiesFile.exists()) {
+            keystorePropertiesFile.inputStream().use { load(it) }
+        }
     }
-}
 
 android {
     namespace = "com.northfield.menuatlas"
@@ -39,11 +40,12 @@ android {
         create("release") {
             val envStorePath = System.getenv("PLAY_KEYSTORE_PATH")
             val propStorePath = keystoreProperties.getProperty("storeFile")
-            val resolvedStoreFile = when {
-                !envStorePath.isNullOrBlank() -> file(envStorePath)
-                !propStorePath.isNullOrBlank() -> rootProject.file(propStorePath)
-                else -> null
-            }
+            val resolvedStoreFile =
+                when {
+                    !envStorePath.isNullOrBlank() -> file(envStorePath)
+                    !propStorePath.isNullOrBlank() -> rootProject.file(propStorePath)
+                    else -> null
+                }
             if (resolvedStoreFile != null && resolvedStoreFile.exists()) {
                 storeFile = resolvedStoreFile
                 storePassword = System.getenv("PLAY_KEYSTORE_PASSWORD")

@@ -38,110 +38,110 @@ object TravelCardPhrasebook {
     )
 
     private val headlines: Map<String, Pair<String, String>> = mapOf(
-        "en" to (
+        "en" to Pair(
             "SEVERE FOOD ALLERGY — MEDICAL EMERGENCY",
             "Even trace amounts or cross-contact can cause a severe reaction. Please prepare safely:",
-            ),
-        "ja" to (
+        ),
+        "ja" to Pair(
             "重度の食物アレルギーがあります（緊急注意）",
             "微量や調理器具の共用でも重いアレルギー反応を起こします。以下の食材・出汁を避けてください：",
-            ),
-        "es" to (
+        ),
+        "es" to Pair(
             "ALERGIA ALIMENTARIA GRAVE — RIESGO MÉDICO",
             "Incluso trazas o contaminación cruzada pueden causar una reacción grave. Por favor evite:",
-            ),
-        "fr" to (
+        ),
+        "fr" to Pair(
             "ALLERGIE ALIMENTAIRE SÉVÈRE — URGENCE MÉDICALE",
             "Même des traces ou une contamination croisée peuvent provoquer une réaction grave :",
-            ),
-        "it" to (
+        ),
+        "it" to Pair(
             "ALLERGIA ALIMENTARE GRAVE — EMERGENZA MEDICA",
             "Anche minime tracce o contaminazione crociata possono causare una reazione grave:",
-            ),
-        "de" to (
+        ),
+        "de" to Pair(
             "SCHWERE LEBENSMITTELALLERGIE — MEDIZINISCHER NOTFALL",
             "Selbst kleinste Spuren oder Kreuzkontamination können eine schwere Reaktion auslösen:",
-            ),
-        "pt" to (
+        ),
+        "pt" to Pair(
             "ALERGIA ALIMENTAR GRAVE — EMERGÊNCIA MÉDICA",
             "Mesmo vestígios ou contaminação cruzada podem causar reação grave. Por favor evite:",
-            ),
-        "zh" to (
+        ),
+        "zh" to Pair(
             "严重食物过敏 — 医疗警示",
             "即使微量或交叉污染也可能引发严重过敏反应。请勿使用以下食材或汤底：",
-            ),
-        "ko" to (
+        ),
+        "ko" to Pair(
             "심각한 식품 알레르기 — 응급 주의",
             "미량이나 교차 오염만으로도 심각한 반응이 일어날 수 있습니다. 아래 재료를 피해 주세요:",
-            ),
-        "th" to (
+        ),
+        "th" to Pair(
             "แพ้อาหารรุนแรง — เหตุฉุกเฉินทางการแพทย์",
             "แม้ปริมาณเล็กน้อยหรือการปนเปื้อนข้ามอาจทำให้เกิดอาการแพ้รุนแรง โปรดหลีกเลี่ยง:",
-            ),
-        "vi" to (
+        ),
+        "vi" to Pair(
             "DỊ ỨNG THỰC PHẨM NẶNG — KHẨN CẤP Y TẾ",
             "Ngay cả lượng nhỏ hoặc nhiễm chéo cũng có thể gây phản ứng nghiêm trọng. Xin tránh:",
-            ),
-        "hi" to (
+        ),
+        "hi" to Pair(
             "गंभीर खाद्य एलर्जी — चिकित्सीय चेतावनी",
             "थोड़ी सी मात्रा या क्रॉस-संपर्क से भी गंभीर प्रतिक्रिया हो सकती है। कृपया इनसे बचें:",
-            ),
-        "id" to (
+        ),
+        "id" to Pair(
             "ALERGI MAKANAN BERAT — DARURAT MEDIS",
             "Sedikit sisa atau kontaminasi silang dapat memicu reaksi berat. Mohon hindari:",
-            ),
-        "tr" to (
+        ),
+        "tr" to Pair(
             "CİDDİ BESİN ALERJİSİ — TIBBİ ACİL DURUM",
             "Eser miktarda bile veya çapraz bulaşma yoluyla ciddi reaksiyon gelişebilir:",
-            ),
-        "ar" to (
+        ),
+        "ar" to Pair(
             "حساسية طعام شديدة — تنبيه طبي طارئ",
             "حتى الآثار الضئيلة أو التلوث المتبادل قد يسبب رد فعل خطير. يرجى تجنب:",
-            ),
-        "el" to (
+        ),
+        "el" to Pair(
             "ΣΟΒΑΡΗ ΤΡΟΦΙΚΗ ΑΛΛΕΡΓΙΑ — ΙΑΤΡΙΚΟ ΕΠΕΙΓΟΝ",
             "Ακόμη και ίχνη ή επιμόλυνση μπορεί να προκαλέσουν σοβαρή αντίδραση. Παρακαλώ αποφύγετε:",
-            ),
-        "nl" to (
+        ),
+        "nl" to Pair(
             "ERNSTIGE VOEDSELALLERGIE — MEDISCH NOODGEVAL",
             "Zelfs sporen of kruisbesmetting kunnen een ernstige reactie veroorzaken. Vermijd a.u.b.:",
-            ),
-        "pl" to (
+        ),
+        "pl" to Pair(
             "CIĘŻKA ALERGIA POKARMOWA — ZAGROŻENIE ZDROWIA",
             "Nawet śladowe ilości lub zanieczyszczenie krzyżowe mogą wywołać ciężką reakcję:",
-            ),
-        "sv" to (
+        ),
+        "sv" to Pair(
             "ALLVARLIG MATALLERGI — MEDICINSK VARNING",
             "Även spår eller korskontaminering kan orsaka en allvarlig reaktion. Undvik:",
-            ),
-        "da" to (
+        ),
+        "da" to Pair(
             "ALVORLIG FØDEVAREALLERGI — MEDICINSK ADVARSEL",
             "Selv spor eller krydskontaminering kan udløse en alvorlig reaktion. Undgå venligst:",
-            ),
-        "no" to (
+        ),
+        "no" to Pair(
             "ALVORLIG MATALLERGI — MEDISINSK ADVARSEL",
             "Selv spor eller krysskontaminering kan gi alvorlig reaksjon. Vennligst unngå:",
-            ),
-        "fi" to (
+        ),
+        "fi" to Pair(
             "VAKAVA RUOKA-AINEALLERGIA — LÄÄKETIETEELLINEN VAROITUS",
             "Pienetkin jäämät tai ristikontaminaatio voivat aiheuttaa vakavan reaktion. Vältä:",
-            ),
-        "he" to (
+        ),
+        "he" to Pair(
             "אלרגיה חמורה למזון — אזהרה רפואית",
             "אפילו עקבות מזעריים או זיהום משני עלולים לגרום לתגובה מסכנת חיים. נא להימנע מ:",
-            ),
-        "cs" to (
+        ),
+        "cs" to Pair(
             "ZÁVAŽNÁ POTRAVINOVÁ ALERGIE — ZDRAVOTNÍ RIZIKO",
             "I stopové množství nebo křížová kontaminace mohou vyvolat silnou reakci:",
-            ),
-        "hu" to (
+        ),
+        "hu" to Pair(
             "SÚLYOS ÉTELALLERGIA — ORVOSI VÉSZHELYZET",
             "Még nyomokban vagy keresztszennyeződéssel is súlyos reakciót válthat ki:",
-            ),
-        "ru" to (
+        ),
+        "ru" to Pair(
             "ТЯЖЁЛАЯ ПИЩЕВАЯ АЛЛЕРГИЯ — МЕДИЦИНСКАЯ ТРЕВОГА",
             "Даже следы или перекрёстное загрязнение могут вызвать тяжёлую реакцию. Исключите:",
-            ),
+        ),
     )
 
     private val allergenTranslations: Map<AllergenType, Map<String, String>> = mapOf(
@@ -290,8 +290,8 @@ object TravelCardPhrasebook {
                 "id" to "Jangan gunakan minyak goreng bersama",
                 "tr" to "Ortak kızartma yağı kullanmayın",
                 "ar" to "لا تستخدم زيت قلي مشترك",
-            )
             ),
+        ),
         CrossContamIconType.SHARED_GRILL_WOK to (
             "Clean grill, pan, or wok before cooking" to mapOf(
                 "ja" to "調理前にフライパン・中華鍋・網を洗ってください",
@@ -308,8 +308,8 @@ object TravelCardPhrasebook {
                 "id" to "Bersihkan wajan atau panggangan sebelum memasak",
                 "tr" to "Pişirmeden önce ızgara veya tavayı temizleyin",
                 "ar" to "نظف الشواية أو المقلاة جيداً قبل الطهي",
-            )
             ),
+        ),
         CrossContamIconType.HIDDEN_BROTH_SAUCE to (
             "Check broths, stocks, glazes, and marinades" to mapOf(
                 "ja" to "出汁・スープ・タレ・ソースの原材料をご確認ください",
@@ -326,8 +326,8 @@ object TravelCardPhrasebook {
                 "id" to "Periksa kaldu, saus, dan bumbu rendaman",
                 "tr" to "Et suyu, sos ve marinasyon içeriklerini kontrol edin",
                 "ar" to "تحقق من مكونات المرق والصلصات والتتبيلات",
-            )
             ),
+        ),
         CrossContamIconType.CLEAN_UTENSILS to (
             "Use clean cutting board, knife, and gloves" to mapOf(
                 "ja" to "清潔なまな板・包丁・手袋をご使用ください",
@@ -344,8 +344,8 @@ object TravelCardPhrasebook {
                 "id" to "Gunakan talenan, pisau, dan sarung tangan bersih",
                 "tr" to "Temiz kesme tahtası, bıçak ve eldiven kullanın",
                 "ar" to "استخدم لوح تقطيع وسكين وقفازات نظيفة",
-            )
             ),
+        ),
     )
 
     fun buildChefCard(
