@@ -409,6 +409,7 @@ private fun CameraCapturePanel(
     val lifecycleOwner = LocalLifecycleOwner.current
     val previewView = remember { PreviewView(context) }
     val imageCapture = remember { ImageCapture.Builder().build() }
+    var activeCameraProvider by remember { mutableStateOf<ProcessCameraProvider?>(null) }
 
     DisposableEffect(lifecycleOwner) {
         val cameraProviderFuture = ProcessCameraProvider.getInstance(context)
@@ -417,6 +418,7 @@ private fun CameraCapturePanel(
             {
                 runCatching {
                     val provider = cameraProviderFuture.get()
+                    activeCameraProvider = provider
                     val preview = Preview.Builder().build().apply {
                         surfaceProvider = previewView.surfaceProvider
                     }
@@ -431,7 +433,7 @@ private fun CameraCapturePanel(
             },
             executor,
         )
-        onDispose { runCatching { cameraProviderFuture.get().unbindAll() } }
+        onDispose { runCatching { activeCameraProvider?.unbindAll() } }
     }
 
     Card(shape = RoundedCornerShape(20.dp), modifier = Modifier.fillMaxWidth()) {
