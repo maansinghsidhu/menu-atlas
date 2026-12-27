@@ -179,12 +179,12 @@ object MenuAllergenAnalyzer {
             if (matchIndex < 0) continue
             if (isNegatedAt(normalized, matchIndex, base.keyword.length)) {
                 negatedTerms.add(base.keyword)
-                continue
-            }
-            val relevantAllergens = base.allergens.intersect(activeAllergens)
-            if (relevantAllergens.isNotEmpty()) {
-                matchedAllergens.addAll(relevantAllergens)
-                hiddenBaseLabels.add("${base.keyword}: ${base.explanation}")
+            } else {
+                val relevantAllergens = base.allergens.intersect(activeAllergens)
+                if (relevantAllergens.isNotEmpty()) {
+                    matchedAllergens.addAll(relevantAllergens)
+                    hiddenBaseLabels.add("${base.keyword}: ${base.explanation}")
+                }
             }
         }
     }
