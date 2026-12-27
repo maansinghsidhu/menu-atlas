@@ -417,7 +417,7 @@ private fun CameraCapturePanel(
         cameraProviderFuture.addListener(
             {
                 runCatching {
-                    val provider = cameraProviderFuture.get()
+                    val provider = (cameraProviderFuture as java.util.concurrent.Future<ProcessCameraProvider>).get()
                     activeCameraProvider = provider
                     val preview = Preview.Builder().build().apply {
                         surfaceProvider = previewView.surfaceProvider

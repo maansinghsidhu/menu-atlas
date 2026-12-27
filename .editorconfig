@@ -21,3 +21,5 @@ ktlint_standard_trailing-comma-on-declaration-site = disabled
 ktlint_standard_function-expression-body = disabled
 ktlint_standard_no-empty-first-line-in-class-body = disabled
 ktlint_standard_blank-line-before-declaration = disabled
+ktlint_standard_argument-list-wrapping = disabled
+ktlint_standard_wrapping = disabled
