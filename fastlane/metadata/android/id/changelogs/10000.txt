@@ -1,0 +1,1 @@
+Rilis awal MenuAtlas untuk pengguna Bahasa Indonesia: 14 peringatan alergen utama, pemindaian OCR kamera offline, Kartu Koki 26 bahasa, dan detektor dasar kuliner tersembunyi offline.

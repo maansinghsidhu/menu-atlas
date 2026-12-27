@@ -1,0 +1,16 @@
+MenuAtlas ist Ihr Offline-Restaurantmenü-Allergen-Scanner und Reise-Allergiekarten-Pass. Dekodieren Sie ausländische Gerichte, entdecken Sie versteckte kulinarische Basen wie Dashi, Roux, Satay, Ghee und Fischsauce und zeigen Sie in Sekundenschnelle eine Chefkoch-Karte in Landessprache an — ohne Paywalls bei Sicherheitswarnungen.
+
+WICHTIGE KOSTENLOSE FUNKTIONEN (100% OFFLINE & OHNE KONTO)
+• Flip-to-Chef Native Allergenkarte: Tippen Sie, um zwischen Ihrer englischen Zusammenfassung und einer kontrastreichen Küchenkarte in 26 Sprachen (Japanisch, Spanisch, Französisch, Italienisch, Deutsch, Thailändisch, Koreanisch, Chinesisch, Arabisch, Hindi u.v.m.) mit klaren Symbolen gegen Kreuzkontamination zu wechseln.
+• Offline CameraX & Multi-Script OCR-Scanner: Scannen Sie Papiermenüs oder fügen Sie Gerichtetext ein, um 14 Hauptallergene und über 45 versteckte kulinarische Basen mit Verneinungserkennung ("ohne", "sans", "sin", "nut-free") zu prüfen.
+• Startbildschirm-Notfall-Widget & App-Verknüpfung: Öffnen Sie Ihre Vollbild-Chefkochkarte direkt von Ihrem Startbildschirm mit nur einem Tippen.
+• Nur-Text- & Wallet-Karten-Freigabe: Teilen Sie Ihre Reise-Allergiekarte jederzeit mit Begleitern oder Gastgebern.
+
+MENUATLAS PRO (OPTIONALES UPGRADE)
+• Gemini 2.5 Flash Multimodaler Dekodierer: Lesen Sie stylische, kursive oder schlecht beleuchtete ausländische Menüs mit Garmethode und Geschmacksnoten.
+• Kombinierte Gruppen-Allergenmatrix: Scannen Sie Menüs gleichzeitig gegen mehrere Familien- oder Begleitprofile.
+• Druckbares Wallet-PDF-Paket & Gerichtsjournal: Exportieren Sie kartenformatige PDF-Karten und verfolgen Sie sichere Restaurants.
+• Optionale Cloud-Synchronisierung: Sichern Sie Profile geräteübergreifend mit Google Sign-In.
+
+DATENSCHUTZ AN ERSTER STELLE
+Keine Werbung, keine Verfolgung und kein Zwangskonto. Sicherheitswarnungen bleiben für immer kostenlos.

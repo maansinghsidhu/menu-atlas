@@ -1,0 +1,16 @@
+MenuAtlas is your offline restaurant menu allergen scanner and travel allergy card passport. Decode foreign dishes, spot hidden culinary bases like dashi, roux, satay, ghee, and fish sauce, and flash a full-screen native-language Chef Card in seconds—with zero paywalls on safety alerts.
+
+CORE FREE FEATURES (100% OFFLINE & NO SIGN-UP WALL)
+• Flip-to-Chef Native Allergen Card: Tap to flip between your English summary and a high-contrast kitchen card in 26 languages (Japanese, Spanish, French, Italian, German, Thai, Korean, Chinese, Arabic, Hindi, and more) with clear cross-contamination prep icons.
+• Offline CameraX & Multi-Script OCR Scanner: Scan paper menus or paste dish text to check 14 major allergens and 45+ hidden culinary bases with negation awareness ("without", "sans", "sin", "nut-free").
+• Home Screen Glance Emergency Widget & App Shortcut: Open your Full-Screen Chef Card directly from your home screen in one tap.
+• Plain-Text & Wallet Card Sharing: Share your travel allergy card with companions or hosts anytime.
+
+MENUATLAS PRO (OPTIONAL UPGRADE)
+• Gemini 2.5 Flash Multimodal Decoder: Read stylized, cursive, or dim-lit foreign menus with cooking method and flavor breakdowns.
+• Combined Group Allergen Matrix: Scan menus against multiple family or companion profiles simultaneously.
+• Printable Wallet PDF Pack & Dish Journal: Export pocket-sized PDF cards and track safe restaurants.
+• Optional Cloud Sync: Back up profiles across devices with Google Sign-In.
+
+PRIVACY FIRST
+Zero ads, zero behavioral trackers, and zero forced accounts. Safety alerts stay free forever.

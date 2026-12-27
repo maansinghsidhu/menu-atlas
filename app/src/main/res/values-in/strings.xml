@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MenuAtlas</string>
+    <string name="app_tagline">Dekoder Hidangan &amp; Atlas Alergen Parah</string>
+    <string name="widget_name">Kartu Koki Darurat</string>
+    <string name="widget_description">Luncurkan kartu alergen parah berbahasa asli dengan cepat dari layar beranda Anda.</string>
+    <string name="widget_tap_to_show">Ketuk untuk Kartu Koki Layar Penuh</string>
+    <string name="widget_no_allergens">Tidak ada alergen parah yang dipilih</string>
+    <string name="shortcut_chef_card_short">Kartu Koki</string>
+    <string name="shortcut_chef_card_long">Tampilkan Kartu Alergen Koki</string>
+
+    <!-- Navigation Deck Tabs -->
+    <string name="tab_chef_card">Kartu Koki</string>
+    <string name="tab_scanner">Pemindai</string>
+    <string name="tab_atlas">Atlas</string>
+    <string name="cd_settings">Pengaturan &amp; Sinkronisasi Cloud</string>
+    <string name="cd_pro_badge">MenuAtlas Pro</string>
+    <string name="cd_fullscreen_card">Kartu koki layar penuh</string>
+    <string name="cd_flip_card">Balik kartu</string>
+    <string name="cd_share_card">Bagikan kartu alergi</string>
+    <string name="cd_close">Tutup</string>
+
+    <!-- Chef Card Deck -->
+    <string name="chef_card_header">Paspor Alergen Parah</string>
+    <string name="chef_card_tap_hint">Ketuk kartu untuk beralih antara tampilan Pelancong &amp; Dapur</string>
+    <string name="chef_card_traveler_side">Ringkasan Pelancong</string>
+    <string name="chef_card_kitchen_side">Peringatan Dapur (%1$s)</string>
+    <string name="chef_card_select_language">Bahasa Dapur</string>
+    <string name="chef_card_fullscreen_cta">Tampilan Koki Layar Penuh</string>
+    <string name="chef_card_share_cta">Bagikan Kartu</string>
+    <string name="chef_card_active_allergens_count" formatted="false">%1$d alergen aktif</string>
+    <string name="chef_card_cross_contam_title">Aturan Persiapan Kontaminasi Silang</string>
+    <string name="chef_card_empty_title">Pilih setidaknya satu alergen</string>
+    <string name="chef_card_empty_body">Aktifkan pemicu Anda di tab Atlas agar Kartu Koki Anda memperingatkan dapur secara akurat.</string>
+    <string name="chef_card_exit_fullscreen">Keluar Layar Penuh</string>
+    <string name="chef_card_high_contrast_label">Mode Dapur Kontras Tinggi</string>
+
+    <!-- Scanner Deck -->
+    <string name="scanner_title">Pemindai Alergen Menu</string>
+    <string name="scanner_subtitle">OCR offline + detektor dasar kuliner tersembunyi</string>
+    <string name="scanner_camera_cta">Pindai Menu dengan Kamera</string>
+    <string name="scanner_camera_permission_title">Akses kamera diperlukan untuk pemindaian menu langsung</string>
+    <string name="scanner_camera_permission_body">Berikan akses kamera untuk membaca menu kertas secara offline, atau tempel teks menu di bawah.</string>
+    <string name="scanner_grant_camera">Aktifkan Kamera</string>
+    <string name="scanner_paste_label">Tempel atau ketik baris menu</string>
+    <string name="scanner_paste_hint">cth. Ramen tonkotsu dengan kaldu dashi, udang tempura renyah, minyak wijen panggang</string>
+    <string name="scanner_restaurant_label">Nama Restoran atau Kafe</string>
+    <string name="scanner_analyze_offline_cta">Analisis Menu Offline</string>
+    <string name="scanner_analyze_ai_cta">Dekode dengan Gemini 2.5 Flash</string>
+    <string name="scanner_sample_trattoria">Sampel Trattoria</string>
+    <string name="scanner_sample_izakaya">Sampel Izakaya</string>
+    <string name="scanner_sample_bistro">Sampel Bistro</string>
+    <string name="scanner_results_title">Inspektur Risiko Hidangan</string>
+    <string name="scanner_results_empty">Pindai atau tempel menu apa pun untuk memeriksa kaldu tersembunyi, marinade, dan frasa negasi.</string>
+    <string name="scanner_verdict_safe">AMAN</string>
+    <string name="scanner_verdict_caution">PERHATIAN</string>
+    <string name="scanner_verdict_danger">BAHAYA</string>
+    <string name="scanner_engine_offline">Mesin Atlas Offline</string>
+    <string name="scanner_engine_ai_live">Gemini 2.5 Flash Langsung</string>
+    <string name="scanner_engine_ai_preview">Pratinjau Kuliner Offline</string>
+    <string name="scanner_hidden_bases_label">Dasar Kuliner Tersembunyi</string>
+    <string name="scanner_negation_label">Negasi Aman Terdeteksi</string>
+    <string name="scanner_save_to_journal">Simpan ke Jurnal Hidangan</string>
+    <string name="scanner_saved_toast">Hidangan disimpan ke Jurnal Pelancong</string>
+    <string name="scanner_ocr_processing">Membaca teks menu secara offline…</string>
+    <string name="scanner_ocr_capture">Tangkap &amp; Baca</string>
+    <string name="scanner_ocr_close">Tutup Kamera</string>
+
+    <!-- Traveler Atlas Deck -->
+    <string name="atlas_profiles_title">Profil Pelancong</string>
+    <string name="atlas_add_profile">Tambah Profil Pendamping</string>
+    <string name="atlas_new_profile_hint">Nama pendamping (cth. Maya)</string>
+    <string name="atlas_create_profile_cta">Buat Profil</string>
+    <string name="atlas_group_matrix_title">Matriks Grup Gabungan</string>
+    <string name="atlas_group_matrix_pro">Pro menggabungkan beberapa pemicu pelancong untuk pemindaian aman di meja.</string>
+    <string name="atlas_allergens_title">14 Alergen Utama</string>
+    <string name="atlas_custom_triggers_label">Pemicu kustom (dipisahkan koma)</string>
+    <string name="atlas_save_triggers">Simpan Pemicu</string>
+    <string name="atlas_phrasebook_title">Buku Frasa Dapur Offline</string>
+    <string name="atlas_journal_title">Jurnal Hidangan Restoran Tersimpan</string>
+    <string name="atlas_journal_empty">Belum ada hidangan tersimpan. Simpan hidangan yang diinspeksi dari tab Pemindai.</string>
+    <string name="atlas_export_pdf_cta">Ekspor Paket PDF Dompet</string>
+    <string name="atlas_export_csv_cta">Ekspor Cadangan CSV</string>
+    <string name="atlas_import_csv_cta">Impor Cadangan CSV</string>
+    <string name="atlas_pdf_exported">Paket alergen PDF dompet siap dibagikan</string>
+    <string name="atlas_csv_exported">Cadangan CSV tersanitasi siap</string>
+    <string name="atlas_csv_imported" formatted="false">Berhasil mengimpor %1$d profil dengan aman</string>
+
+    <!-- Pro Paywall & Billing -->
+    <string name="pro_badge_free">TINGKAT GRATIS</string>
+    <string name="pro_badge_active">PRO AKTIF</string>
+    <string name="paywall_title">Buka MenuAtlas Pro</string>
+    <string name="paywall_subtitle" formatted="false">Peringatan keselamatan gratis tetap 100% gratis selamanya. Tingkatkan untuk dekode multimodal Gemini, matriks grup, dan paket PDF dompet.</string>
+    <string name="paywall_feature_ai">Dekoder menu bergaya &amp; remang-remang Gemini 2.5 Flash</string>
+    <string name="paywall_feature_family">Matriks alergen grup gabungan banyak pelancong</string>
+    <string name="paywall_feature_pdf">Paket kartu PDF ukuran dompet yang dapat dicetak &amp; jurnal perjalanan</string>
+    <string name="paywall_feature_sync">Sinkronisasi cloud profil terenkripsi di banyak perangkat</string>
+    <string name="paywall_plan_monthly">Tiket Bulanan</string>
+    <string name="paywall_plan_yearly">Tiket Tahunan · Nilai Terbaik</string>
+    <string name="paywall_plan_lifetime">Buka Kunci Seumur Hidup</string>
+    <string name="paywall_price_monthly">Rp 79.000 / bln</string>
+    <string name="paywall_price_yearly">Rp 479.000 / thn</string>
+    <string name="paywall_price_lifetime">Rp 799.000 sekali bayar</string>
+    <string name="paywall_subscribe_cta">Lanjutkan dengan Google Play</string>
+    <string name="paywall_restore_cta">Pulihkan Pembelian</string>
+    <string name="paywall_pending_notice">Pembelian menunggu konfirmasi dari Google Play.</string>
+    <string name="paywall_billing_unavailable">Penagihan Google Play tidak tersedia dalam mode offline/pratinjau.</string>
+
+    <!-- Settings & Cloud Sync -->
+    <string name="settings_title">Pengaturan Atlas &amp; Sinkronisasi</string>
+    <string name="settings_appearance_section">Tampilan</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Terang</string>
+    <string name="settings_theme_dark">Gelap</string>
+    <string name="settings_dynamic_color">Warna Dinamis Material You</string>
+    <string name="settings_sync_section">Sinkronisasi Cloud Opsional</string>
+    <string name="settings_sync_subtitle" formatted="false">Pemindaian inti dan kartu koki berfungsi 100% offline. Masuk hanya untuk mencadangkan profil keluarga.</string>
+    <string name="settings_google_signin">Masuk dengan Google</string>
+    <string name="settings_signout">Keluar</string>
+    <string name="settings_sync_now">Sinkronkan Profil Sekarang</string>
+    <string name="settings_signed_in_as" formatted="false">Masuk sebagai %1$s</string>
+    <string name="settings_sync_offline_notice">Sinkronisasi cloud dijeda (offline atau pratinjau belum disediakan).</string>
+    <string name="settings_pro_preview_title">Debug / Uji Pratinjau Pro</string>
+    <string name="settings_pro_preview_body">Alihkan fitur Pro secara lokal untuk QA dan verifikasi offline tanpa penagihan Play Store.</string>
+    <string name="settings_upgrade_cta">Lihat Paket Pro</string>
+    <string name="settings_privacy_note">MenuAtlas tidak pernah menjual data diet pribadi atau menghalangi peringatan alergen darurat.</string>
+
+    <!-- Allergen Names -->
+    <string name="allergen_peanuts">Kacang Tanah</string>
+    <string name="allergen_tree_nuts">Kacang Pohon</string>
+    <string name="allergen_milk">Produk Susu / Susu</string>
+    <string name="allergen_eggs">Telur</string>
+    <string name="allergen_wheat">Gandum / Gluten</string>
+    <string name="allergen_soy">Kedelai</string>
+    <string name="allergen_fish">Ikan</string>
+    <string name="allergen_crustaceans">Kerang (Krustasea)</string>
+    <string name="allergen_molluscs">Moluska</string>
+    <string name="allergen_sesame">Wijen</string>
+    <string name="allergen_mustard">Mustar</string>
+    <string name="allergen_celery">Seledri</string>
+    <string name="allergen_lupin">Lupin</string>
+    <string name="allergen_sulphites">Sulfit</string>
+</resources>

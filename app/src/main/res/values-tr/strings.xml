@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MenuAtlas</string>
+    <string name="app_tagline">Dekoder Yemek &amp; Şiddetli Alerjen Atlası</string>
+    <string name="widget_name">Acil Şef Kartı</string>
+    <string name="widget_description">Ana ekranınızdan anında yerel dilde şiddetli alerjen kartı açın.</string>
+    <string name="widget_tap_to_show">Tam Ekran Şef Kartı İçin Dokunun</string>
+    <string name="widget_no_allergens">Seçili şiddetli alerjen yok</string>
+    <string name="shortcut_chef_card_short">Şef Kartı</string>
+    <string name="shortcut_chef_card_long">Şef Alerjen Kartını Göster</string>
+
+    <!-- Navigation Deck Tabs -->
+    <string name="tab_chef_card">Şef Kartı</string>
+    <string name="tab_scanner">Tarayıcı</string>
+    <string name="tab_atlas">Atlas</string>
+    <string name="cd_settings">Ayarlar ve Bulut Senkronizasyonu</string>
+    <string name="cd_pro_badge">MenuAtlas Pro</string>
+    <string name="cd_fullscreen_card">Tam ekran şef kartı</string>
+    <string name="cd_flip_card">Kartı çevir</string>
+    <string name="cd_share_card">Alerji kartını paylaş</string>
+    <string name="cd_close">Kapat</string>
+
+    <!-- Chef Card Deck -->
+    <string name="chef_card_header">Şiddetli Alerjen Pasaportu</string>
+    <string name="chef_card_tap_hint">Gezgin ve Mutfak görünümü arasında geçiş yapmak için karta dokunun</string>
+    <string name="chef_card_traveler_side">Gezgin Özeti</string>
+    <string name="chef_card_kitchen_side">Mutfak Uyarısı (%1$s)</string>
+    <string name="chef_card_select_language">Mutfak Dili</string>
+    <string name="chef_card_fullscreen_cta">Tam Ekran Şef Görünümü</string>
+    <string name="chef_card_share_cta">Kartı Paylaş</string>
+    <string name="chef_card_active_allergens_count" formatted="false">%1$d aktif alerjen</string>
+    <string name="chef_card_cross_contam_title">Çapraz Bulaşma Hazırlık Kuralları</string>
+    <string name="chef_card_empty_title">En az bir alerjen seçin</string>
+    <string name="chef_card_empty_body">Şef Kartınızın mutfağı doğru şekilde uyarabilmesi için Atlas sekmesinden tetikleyicilerinizi açın.</string>
+    <string name="chef_card_exit_fullscreen">Tam Ekrandan Çık</string>
+    <string name="chef_card_high_contrast_label">Yüksek Kontratlı Mutfak Modu</string>
+
+    <!-- Scanner Deck -->
+    <string name="scanner_title">Menü Alerjen Tarayıcı</string>
+    <string name="scanner_subtitle">Çevrimdışı OCR + gizli mutfak bazı dedektörü</string>
+    <string name="scanner_camera_cta">Kamera ile Menüyü Tara</string>
+    <string name="scanner_camera_permission_title">Canlı menü taraması için kamera erişimi gerekiyor</string>
+    <string name="scanner_camera_permission_body">Kağıt menüleri çevrimdışı okumak için kamera erişimi verin veya aşağıya menü metni yapıştırın.</string>
+    <string name="scanner_grant_camera">Kamerayı Etkinleştir</string>
+    <string name="scanner_paste_label">Menü satırlarını yapıştırın veya yazın</string>
+    <string name="scanner_paste_hint">örn. Dashi suyu ile tonkotsu ramen, çıtır tempura karides, kavrulmuş susam yağı</string>
+    <string name="scanner_restaurant_label">Restoran veya Kafe Adı</string>
+    <string name="scanner_analyze_offline_cta">Menüyü Çevrimdışı Analiz Et</string>
+    <string name="scanner_analyze_ai_cta">Gemini 2.5 Flash ile Çöz</string>
+    <string name="scanner_sample_trattoria">Trattoria Örneği</string>
+    <string name="scanner_sample_izakaya">Izakaya Örneği</string>
+    <string name="scanner_sample_bistro">Bistro Örneği</string>
+    <string name="scanner_results_title">Yemek Risk Denetçisi</string>
+    <string name="scanner_results_empty">Gizli et suyu, marinat ve olumsuzlama ifadelerini incelemek için herhangi bir menüyü tarayın veya yapıştırın.</string>
+    <string name="scanner_verdict_safe">GÜVENLİ</string>
+    <string name="scanner_verdict_caution">DİKKAT</string>
+    <string name="scanner_verdict_danger">TEHLİKE</string>
+    <string name="scanner_engine_offline">Çevrimdışı Atlas Motoru</string>
+    <string name="scanner_engine_ai_live">Gemini 2.5 Flash Canlı</string>
+    <string name="scanner_engine_ai_preview">Çevrimdışı Mutfak Önizlemesi</string>
+    <string name="scanner_hidden_bases_label">Gizli Mutfak Bazları</string>
+    <string name="scanner_negation_label">Güvenli Olumsuzlama Algılandı</string>
+    <string name="scanner_save_to_journal">Yemek Günlüğüne Kaydet</string>
+    <string name="scanner_saved_toast">Yemek Gezgin Günlüğüne kaydedildi</string>
+    <string name="scanner_ocr_processing">Menü metni çevrimdışı okunuyor…</string>
+    <string name="scanner_ocr_capture">Yakala ve Oku</string>
+    <string name="scanner_ocr_close">Kamerayı Kapat</string>
+
+    <!-- Traveler Atlas Deck -->
+    <string name="atlas_profiles_title">Gezgin Profilleri</string>
+    <string name="atlas_add_profile">Refakatçi Profili Ekle</string>
+    <string name="atlas_new_profile_hint">Refakatçi adı (örn. Maya)</string>
+    <string name="atlas_create_profile_cta">Profil Oluştur</string>
+    <string name="atlas_group_matrix_title">Birleştirilmiş Grup Matrisi</string>
+    <string name="atlas_group_matrix_pro">Pro, masa güvenli tarama için birden fazla gezgin tetikleyicisini birleştirir.</string>
+    <string name="atlas_allergens_title">14 Başlıca Alerjen</string>
+    <string name="atlas_custom_triggers_label">Özel tetikleyiciler (virgülle ayrılmış)</string>
+    <string name="atlas_save_triggers">Tetikleyicileri Kaydet</string>
+    <string name="atlas_phrasebook_title">Çevrimdışı Mutfak Deyimler Kitabı</string>
+    <string name="atlas_journal_title">Kaydedilmiş Restoran Yemek Günlüğü</string>
+    <string name="atlas_journal_empty">Henüz kaydedilmiş yemek yok. Tarayıcı sekmesinden incelenen yemekleri kaydedin.</string>
+    <string name="atlas_export_pdf_cta">Cüzdan PDF Paketi Dışa Aktar</string>
+    <string name="atlas_export_csv_cta">CSV Yedeği Dışa Aktar</string>
+    <string name="atlas_import_csv_cta">CSV Yedeği İçe Aktar</string>
+    <string name="atlas_pdf_exported">Paylaşılmaya hazır cüzdan PDF alerjen paketi</string>
+    <string name="atlas_csv_exported">Temizlenmiş CSV yedeği hazır</string>
+    <string name="atlas_csv_imported" formatted="false">%1$d profil güvenle içe aktarıldı</string>
+
+    <!-- Pro Paywall & Billing -->
+    <string name="pro_badge_free">ÜCRETSİZ KATMAN</string>
+    <string name="pro_badge_active">PRO AKTİF</string>
+    <string name="paywall_title">MenuAtlas Pro\'nun Kilidini Açın</string>
+    <string name="paywall_subtitle" formatted="false">Ücretsiz güvenlik uyarıları sonsuza kadar %1$s ücretsiz kalır. Gemini çok modlu çözme, grup matrisleri ve cüzdan PDF paketleri için yükseltin.</string>
+    <string name="paywall_feature_ai">Gemini 2.5 Flash stilli &amp; loş ışıklı menü kod çözücü</string>
+    <string name="paywall_feature_family">Çoklu gezgin birleştirilmiş grup alerjen matrisi</string>
+    <string name="paywall_feature_pdf">Yazdırılabilir cüzdan boyutunda PDF kart paketi &amp; gezi günlüğü</string>
+    <string name="paywall_feature_sync">Şifreli çoklu cihaz profil bulut senkronizasyonu</string>
+    <string name="paywall_plan_monthly">Aylık Geçiş</string>
+    <string name="paywall_plan_yearly">Yıllık Geçiş · En İyi Değer</string>
+    <string name="paywall_plan_lifetime">Ömür Boyu Kilit Açma</string>
+    <string name="paywall_price_monthly">149,99 ₺ / ay</string>
+    <string name="paywall_price_yearly">899,99 ₺ / yıl</string>
+    <string name="paywall_price_lifetime">1.499,99 ₺ bir kez</string>
+    <string name="paywall_subscribe_cta">Google Play ile Devam Et</string>
+    <string name="paywall_restore_cta">Satın Alımları Geri Yükle</string>
+    <string name="paywall_pending_notice">Google Play\'den satın alma onayı bekleniyor.</string>
+    <string name="paywall_billing_unavailable">Çevrimdışı/önizleme modunda Google Play Faturalandırma kullanılamıyor.</string>
+
+    <!-- Settings & Cloud Sync -->
+    <string name="settings_title">Atlas Ayarları ve Senkronizasyon</string>
+    <string name="settings_appearance_section">Görünüm</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Açık</string>
+    <string name="settings_theme_dark">Koyu</string>
+    <string name="settings_dynamic_color">Material You Dinamik Renk</string>
+    <string name="settings_sync_section">İsteğe Bağlı Bulut Senkronizasyonu</string>
+    <string name="settings_sync_subtitle" formatted="false">Temel tarama ve şef kartları %100 çevrimdışı çalışır. Yalnızca aile profillerini yedeklemek için oturum açın.</string>
+    <string name="settings_google_signin">Google ile Oturum Aç</string>
+    <string name="settings_signout">Oturumu Kapat</string>
+    <string name="settings_sync_now">Profilleri Şimdi Senkronize Et</string>
+    <string name="settings_signed_in_as" formatted="false">%1$s olarak oturum açıldı</string>
+    <string name="settings_sync_offline_notice">Bulut senkronizasyonu duraklatıldı (çevrimdışı veya sağlanmamış önizleme).</string>
+    <string name="settings_pro_preview_title">Hata Ayıklama / Test Pro Önizlemesi</string>
+    <string name="settings_pro_preview_body">Play Store faturalandırması olmadan QA ve çevrimdışı doğrulama için Pro özelliklerini yerel olarak açıp kapatın.</string>
+    <string name="settings_upgrade_cta">Pro Planları Görüntüle</string>
+    <string name="settings_privacy_note">MenuAtlas asla kişisel diyet verilerini satmaz veya acil alerjen uyarılarını engellemez.</string>
+
+    <!-- Allergen Names -->
+    <string name="allergen_peanuts">Yer Fıstığı</string>
+    <string name="allergen_tree_nuts">Ağaç Yemişleri</string>
+    <string name="allergen_milk">Süt Ürünleri / Süt</string>
+    <string name="allergen_eggs">Yumurta</string>
+    <string name="allergen_wheat">Buğday / Glüten</string>
+    <string name="allergen_soy">Soya</string>
+    <string name="allergen_fish">Balık</string>
+    <string name="allergen_crustaceans">Kabuklu Deniz Ürünleri (Kabuklular)</string>
+    <string name="allergen_molluscs">Yumuşakçalar</string>
+    <string name="allergen_sesame">Susam</string>
+    <string name="allergen_mustard">Hardal</string>
+    <string name="allergen_celery">Kereviz</string>
+    <string name="allergen_lupin">Acı Bakla (Lupin)</string>
+    <string name="allergen_sulphites">Sülfitler</string>
+</resources>

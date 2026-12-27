@@ -1,0 +1,5 @@
+Rilascio iniziale di MenuAtlas v1.0.0:
+- Scheda allergeni gravi interattiva Flip-to-Chef in 26 lingue con icone di contaminazione crociata
+- Scanner menu offline CameraX + ML Kit multi-script con motore per basi culinarie nascoste e negazioni
+- Widget d'emergenza Glance per la schermata iniziale e collegamento rapido 'Mostra scheda chef'
+- Pro facoltativo: decodificatore menu stilizzato Gemini 2.5 Flash, matrice allergeni di gruppo, pacchetto PDF e sync cloud

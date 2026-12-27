@@ -1,0 +1,1 @@
+Lançamento inicial do MenuAtlas Pro com scanner offline, cartão de chef em 26 idiomas, suporte ao Gemini 2.5 Flash e sincronização opcional com Google Play Billing.

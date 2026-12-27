@@ -1,0 +1,1 @@
+Erste Veröffentlichung von MenuAtlas Pro mit Offline-Scanner, Chefkoch-Karte in 26 Sprachen, Gemini 2.5 Flash und Google Play Billing.
