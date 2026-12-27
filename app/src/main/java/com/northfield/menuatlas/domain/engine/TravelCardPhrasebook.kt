@@ -274,8 +274,9 @@ object TravelCardPhrasebook {
     )
 
     private val prepRules: Map<CrossContamIconType, Pair<String, Map<String, String>>> = mapOf(
-        CrossContamIconType.SHARED_FRYER to (
-            "No shared fryer oil with allergen foods" to mapOf(
+        CrossContamIconType.SHARED_FRYER to Pair(
+            "No shared fryer oil with allergen foods",
+            mapOf(
                 "ja" to "同じ揚げ油を使用しないでください",
                 "es" to "No usar aceite de freidora compartido",
                 "fr" to "Pas d'huile de friture partagée",
@@ -292,8 +293,9 @@ object TravelCardPhrasebook {
                 "ar" to "لا تستخدم زيت قلي مشترك",
             ),
         ),
-        CrossContamIconType.SHARED_GRILL_WOK to (
-            "Clean grill, pan, or wok before cooking" to mapOf(
+        CrossContamIconType.SHARED_GRILL_WOK to Pair(
+            "Clean grill, pan, or wok before cooking",
+            mapOf(
                 "ja" to "調理前にフライパン・中華鍋・網を洗ってください",
                 "es" to "Limpiar plancha, sartén o wok antes de cocinar",
                 "fr" to "Nettoyer gril, poêle ou wok avant cuisson",
@@ -310,8 +312,9 @@ object TravelCardPhrasebook {
                 "ar" to "نظف الشواية أو المقلاة جيداً قبل الطهي",
             ),
         ),
-        CrossContamIconType.HIDDEN_BROTH_SAUCE to (
-            "Check broths, stocks, glazes, and marinades" to mapOf(
+        CrossContamIconType.HIDDEN_BROTH_SAUCE to Pair(
+            "Check broths, stocks, glazes, and marinades",
+            mapOf(
                 "ja" to "出汁・スープ・タレ・ソースの原材料をご確認ください",
                 "es" to "Verificar caldos, fondos, salsas y adobos",
                 "fr" to "Vérifier bouillons, fonds, sauces et marinades",
@@ -328,8 +331,9 @@ object TravelCardPhrasebook {
                 "ar" to "تحقق من مكونات المرق والصلصات والتتبيلات",
             ),
         ),
-        CrossContamIconType.CLEAN_UTENSILS to (
-            "Use clean cutting board, knife, and gloves" to mapOf(
+        CrossContamIconType.CLEAN_UTENSILS to Pair(
+            "Use clean cutting board, knife, and gloves",
+            mapOf(
                 "ja" to "清潔なまな板・包丁・手袋をご使用ください",
                 "es" to "Usar tabla, cuchillo y guantes limpios",
                 "fr" to "Utiliser planche, couteau et gants propres",

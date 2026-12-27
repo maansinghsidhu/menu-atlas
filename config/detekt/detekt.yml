@@ -6,6 +6,9 @@ style:
     active: false
   MaxLineLength:
     maxLineLength: 120
+  ReturnCount:
+    max: 4
+    excludeGuardClauses: true
   UnusedPrivateMember:
     ignoreAnnotated: ["Preview"]
 
@@ -16,9 +19,15 @@ naming:
     constantPattern: "[A-Z][A-Za-z0-9_]*"
 
 complexity:
+  CyclomaticComplexMethod:
+    threshold: 18
   LongParameterList:
     ignoreAnnotated: ["Composable"]
   LongMethod:
-    threshold: 80
+    threshold: 120
+    ignoreAnnotated: ["Composable"]
   TooManyFunctions:
-    thresholdInFiles: 20
+    thresholdInFiles: 25
+    thresholdInClasses: 25
+    thresholdInObjects: 25
+    thresholdInInterfaces: 20

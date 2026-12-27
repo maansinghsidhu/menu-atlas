@@ -157,12 +157,11 @@ object MenuAllergenAnalyzer {
             val synonyms = CulinaryHiddenBaseDictionary.directAllergenSynonyms[allergen].orEmpty()
             for (term in synonyms) {
                 val matchIndex = findTermIndex(normalized, term)
-                if (matchIndex >= 0) {
-                    if (isNegatedAt(normalized, matchIndex, term.length)) {
-                        negatedTerms.add(term)
-                    } else {
-                        matchedAllergens.add(allergen)
-                    }
+                if (matchIndex < 0) continue
+                if (isNegatedAt(normalized, matchIndex, term.length)) {
+                    negatedTerms.add(term)
+                } else {
+                    matchedAllergens.add(allergen)
                 }
             }
         }
@@ -177,16 +176,15 @@ object MenuAllergenAnalyzer {
     ) {
         for (base in CulinaryHiddenBaseDictionary.hiddenBases) {
             val matchIndex = findTermIndex(normalized, base.keyword)
-            if (matchIndex >= 0) {
-                if (isNegatedAt(normalized, matchIndex, base.keyword.length)) {
-                    negatedTerms.add(base.keyword)
-                } else {
-                    val relevantAllergens = base.allergens.intersect(activeAllergens)
-                    if (relevantAllergens.isNotEmpty()) {
-                        matchedAllergens.addAll(relevantAllergens)
-                        hiddenBaseLabels.add("${base.keyword}: ${base.explanation}")
-                    }
-                }
+            if (matchIndex < 0) continue
+            if (isNegatedAt(normalized, matchIndex, base.keyword.length)) {
+                negatedTerms.add(base.keyword)
+                continue
+            }
+            val relevantAllergens = base.allergens.intersect(activeAllergens)
+            if (relevantAllergens.isNotEmpty()) {
+                matchedAllergens.addAll(relevantAllergens)
+                hiddenBaseLabels.add("${base.keyword}: ${base.explanation}")
             }
         }
     }

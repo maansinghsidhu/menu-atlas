@@ -157,17 +157,7 @@ class CloudSyncRepository(
                     .document("allergen_profiles")
                     .collection("items")
                     .document(profile.id)
-                    .set(
-                        mapOf(
-                            "id" to profile.id,
-                            "name" to profile.name,
-                            "isActive" to profile.isActive,
-                            "activeAllergensCsv" to profile.activeAllergensCsv,
-                            "customTriggersCsv" to profile.customTriggersCsv,
-                            "targetLanguageCode" to profile.targetLanguageCode,
-                            "updatedAtEpochMs" to profile.updatedAtEpochMs,
-                        ),
-                    ).await()
+                    .set(profilePayload(profile)).await()
             }
 
             scans.take(25).forEach { scan ->
@@ -175,15 +165,7 @@ class CloudSyncRepository(
                     .document("saved_menus")
                     .collection("items")
                     .document(scan.id)
-                    .set(
-                        mapOf(
-                            "id" to scan.id,
-                            "restaurantName" to scan.restaurantName,
-                            "highestRisk" to scan.highestRisk,
-                            "usedAiDecoder" to scan.usedAiDecoder,
-                            "createdAtEpochMs" to scan.createdAtEpochMs,
-                        ),
-                    ).await()
+                    .set(scanPayload(scan)).await()
             }
 
             journal.take(50).forEach { entry ->
@@ -191,16 +173,7 @@ class CloudSyncRepository(
                     .document("chef_cards")
                     .collection("items")
                     .document(entry.id)
-                    .set(
-                        mapOf(
-                            "id" to entry.id,
-                            "dishName" to entry.dishName,
-                            "restaurantName" to entry.restaurantName,
-                            "safetyVerdict" to entry.safetyVerdict,
-                            "notes" to entry.notes,
-                            "createdAtEpochMs" to entry.createdAtEpochMs,
-                        ),
-                    ).await()
+                    .set(journalPayload(entry)).await()
             }
 
             userDoc.collection("preferences")
@@ -244,4 +217,31 @@ class CloudSyncRepository(
             BuildConfig.FIRESTORE_DATABASE_ID,
         )
     }.getOrNull()
+
+    private fun profilePayload(profile: AllergenProfileEntity): Map<String, Any> = mapOf(
+        "id" to profile.id,
+        "name" to profile.name,
+        "isActive" to profile.isActive,
+        "activeAllergensCsv" to profile.activeAllergensCsv,
+        "customTriggersCsv" to profile.customTriggersCsv,
+        "targetLanguageCode" to profile.targetLanguageCode,
+        "updatedAtEpochMs" to profile.updatedAtEpochMs,
+    )
+
+    private fun scanPayload(scan: SavedMenuScanEntity): Map<String, Any> = mapOf(
+        "id" to scan.id,
+        "restaurantName" to scan.restaurantName,
+        "highestRisk" to scan.highestRisk,
+        "usedAiDecoder" to scan.usedAiDecoder,
+        "createdAtEpochMs" to scan.createdAtEpochMs,
+    )
+
+    private fun journalPayload(entry: DishJournalEntity): Map<String, Any> = mapOf(
+        "id" to entry.id,
+        "dishName" to entry.dishName,
+        "restaurantName" to entry.restaurantName,
+        "safetyVerdict" to entry.safetyVerdict,
+        "notes" to entry.notes,
+        "createdAtEpochMs" to entry.createdAtEpochMs,
+    )
 }

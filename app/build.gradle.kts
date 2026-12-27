@@ -67,7 +67,7 @@ android {
             }
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
-                "proguard-rules.pro",
+                "proguard-rules.pro"
             )
             val releaseConfig = signingConfigs.getByName("release")
             if (releaseConfig.storeFile != null) {
@@ -141,7 +141,7 @@ detekt {
 tasks.withType<Test>().configureEach {
     systemProperty(
         "robolectric.dependency.repo.url",
-        "https://maven-central.storage-download.googleapis.com/maven2",
+        "https://maven-central.storage-download.googleapis.com/maven2"
     )
 }
 
