@@ -91,6 +91,15 @@ fun FlipChefCardDeck(
         modifier = modifier.fillMaxWidth(),
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
+        ChefCardActionRow(
+            onFlip = {
+                haptics.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                onFlip()
+            },
+            onOpenFullScreen = onOpenFullScreen,
+            onShareCard = onShareCard,
+        )
+
         val faceRotation = if (rotation <= 90f) rotation else rotation - 180f
         Box(
             modifier = Modifier
@@ -122,62 +131,66 @@ fun FlipChefCardDeck(
                 )
             }
         }
+    }
+}
 
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.spacedBy(10.dp),
+@Composable
+private fun ChefCardActionRow(
+    onFlip: () -> Unit,
+    onOpenFullScreen: () -> Unit,
+    onShareCard: () -> Unit,
+) {
+    Row(
+        modifier = Modifier.fillMaxWidth(),
+        horizontalArrangement = Arrangement.spacedBy(10.dp),
+    ) {
+        OutlinedButton(
+            onClick = onFlip,
+            modifier = Modifier
+                .weight(1f)
+                .heightIn(min = 48.dp)
+                .testTag("btn_flip_chef_card"),
         ) {
-            OutlinedButton(
-                onClick = {
-                    haptics.performHapticFeedback(HapticFeedbackType.TextHandleMove)
-                    onFlip()
-                },
-                modifier = Modifier
-                    .weight(1f)
-                    .heightIn(min = 48.dp)
-                    .testTag("btn_flip_chef_card"),
-            ) {
-                Icon(
-                    imageVector = Icons.Rounded.FlipCameraAndroid,
-                    contentDescription = stringResource(R.string.cd_flip_card),
-                    modifier = Modifier.size(18.dp),
-                )
-                Spacer(modifier = Modifier.width(6.dp))
-                Text(text = stringResource(R.string.cd_flip_card), maxLines = 2)
-            }
+            Icon(
+                imageVector = Icons.Rounded.FlipCameraAndroid,
+                contentDescription = stringResource(R.string.cd_flip_card),
+                modifier = Modifier.size(18.dp),
+            )
+            Spacer(modifier = Modifier.width(6.dp))
+            Text(text = stringResource(R.string.cd_flip_card), maxLines = 2)
+        }
 
-            Button(
-                onClick = onOpenFullScreen,
-                modifier = Modifier
-                    .weight(1.2f)
-                    .heightIn(min = 48.dp)
-                    .testTag("btn_fullscreen_chef_card"),
-            ) {
-                Icon(
-                    imageVector = Icons.Rounded.Fullscreen,
-                    contentDescription = stringResource(R.string.cd_fullscreen_card),
-                    modifier = Modifier.size(18.dp),
-                )
-                Spacer(modifier = Modifier.width(6.dp))
-                Text(text = stringResource(R.string.chef_card_fullscreen_cta), maxLines = 2)
-            }
+        Button(
+            onClick = onOpenFullScreen,
+            modifier = Modifier
+                .weight(1.2f)
+                .heightIn(min = 48.dp)
+                .testTag("btn_fullscreen_chef_card"),
+        ) {
+            Icon(
+                imageVector = Icons.Rounded.Fullscreen,
+                contentDescription = stringResource(R.string.cd_fullscreen_card),
+                modifier = Modifier.size(18.dp),
+            )
+            Spacer(modifier = Modifier.width(6.dp))
+            Text(text = stringResource(R.string.chef_card_fullscreen_cta), maxLines = 2)
+        }
 
-            IconButton(
-                onClick = onShareCard,
-                modifier = Modifier
-                    .size(48.dp)
-                    .background(
-                        color = MaterialTheme.colorScheme.surfaceVariant,
-                        shape = RoundedCornerShape(14.dp),
-                    )
-                    .testTag("btn_share_chef_card"),
-            ) {
-                Icon(
-                    imageVector = Icons.Rounded.Share,
-                    contentDescription = stringResource(R.string.cd_share_card),
-                    tint = MaterialTheme.colorScheme.primary,
+        IconButton(
+            onClick = onShareCard,
+            modifier = Modifier
+                .size(48.dp)
+                .background(
+                    color = MaterialTheme.colorScheme.surfaceVariant,
+                    shape = RoundedCornerShape(14.dp),
                 )
-            }
+                .testTag("btn_share_chef_card"),
+        ) {
+            Icon(
+                imageVector = Icons.Rounded.Share,
+                contentDescription = stringResource(R.string.cd_share_card),
+                tint = MaterialTheme.colorScheme.primary,
+            )
         }
     }
 }
