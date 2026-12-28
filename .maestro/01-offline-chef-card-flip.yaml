@@ -1,0 +1,29 @@
+appId: com.northfield.menuatlas
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "canvas_flip_chef_card"
+- takeScreenshot: "01-chef-card-front"
+- scrollUntilVisible:
+    element:
+      id: "btn_flip_chef_card"
+    direction: DOWN
+- tapOn:
+    id: "btn_flip_chef_card"
+- assertVisible:
+    id: "txt_kitchen_headline"
+- takeScreenshot: "01-chef-card-kitchen-back"
+- scrollUntilVisible:
+    element:
+      id: "btn_fullscreen_chef_card"
+    direction: DOWN
+- tapOn:
+    id: "btn_fullscreen_chef_card"
+- assertVisible:
+    id: "fullscreen_chef_overlay"
+- takeScreenshot: "01-chef-card-fullscreen"
+- tapOn:
+    id: "btn_exit_fullscreen_chef"
+- assertVisible:
+    id: "canvas_flip_chef_card"

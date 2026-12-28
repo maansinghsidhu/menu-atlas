@@ -233,7 +233,7 @@ class PlayBillingRepository(
                 ?.firstOrNull()
                 ?.pricingPhases
                 ?.pricingPhaseList
-                ?.firstOrNull()
+                ?.lastOrNull()
                 ?.formattedPrice
         } else {
             pd.oneTimePurchaseOfferDetails?.formattedPrice

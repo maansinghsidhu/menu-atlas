@@ -14,9 +14,11 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -132,7 +134,7 @@ fun FlipChefCardDeck(
                 },
                 modifier = Modifier
                     .weight(1f)
-                    .height(48.dp)
+                    .heightIn(min = 48.dp)
                     .testTag("btn_flip_chef_card"),
             ) {
                 Icon(
@@ -141,14 +143,14 @@ fun FlipChefCardDeck(
                     modifier = Modifier.size(18.dp),
                 )
                 Spacer(modifier = Modifier.width(6.dp))
-                Text(text = stringResource(R.string.cd_flip_card), maxLines = 1)
+                Text(text = stringResource(R.string.cd_flip_card), maxLines = 2)
             }
 
             Button(
                 onClick = onOpenFullScreen,
                 modifier = Modifier
                     .weight(1.2f)
-                    .height(48.dp)
+                    .heightIn(min = 48.dp)
                     .testTag("btn_fullscreen_chef_card"),
             ) {
                 Icon(
@@ -157,7 +159,7 @@ fun FlipChefCardDeck(
                     modifier = Modifier.size(18.dp),
                 )
                 Spacer(modifier = Modifier.width(6.dp))
-                Text(text = stringResource(R.string.chef_card_fullscreen_cta), maxLines = 1)
+                Text(text = stringResource(R.string.chef_card_fullscreen_cta), maxLines = 2)
             }
 
             IconButton(
@@ -189,11 +191,12 @@ private fun TravelerFrontCard(
     val bgColor = if (highContrastMode) Color(0xFFFFFFFF) else MaterialTheme.colorScheme.surfaceVariant
     val inkColor = if (highContrastMode) Color(0xFF111111) else MaterialTheme.colorScheme.onSurface
     val accentColor = if (highContrastMode) DangerCrimson else MaterialTheme.colorScheme.primary
+    val hazardColor = if (highContrastMode) DangerCrimson else MaterialTheme.colorScheme.error
 
     Box(modifier = Modifier.fillMaxWidth().background(bgColor)) {
         ChefPassportFrameCanvas(
             accentColor = accentColor,
-            hazardColor = DangerCrimson,
+            hazardColor = hazardColor,
             contentDesc = payload.emergencyHeadline,
             modifier = Modifier.matchParentSize().clickable(onClick = onCardTap),
         )
@@ -226,7 +229,7 @@ private fun TravelerFrontCard(
             Text(
                 text = stringResource(R.string.chef_card_active_allergens_count, payload.translatedAllergens.size),
                 style = MaterialTheme.typography.labelLarge,
-                color = DangerCrimson,
+                color = hazardColor,
             )
             TravelerFrontAllergenPills(payload = payload, inkColor = inkColor)
             Text(
@@ -278,6 +281,7 @@ fun KitchenBackCard(
 ) {
     val bgColor = if (highContrastMode) Color(0xFFFFFFFF) else MaterialTheme.colorScheme.surfaceContainerHigh
     val inkColor = if (highContrastMode) Color(0xFF000000) else MaterialTheme.colorScheme.onSurface
+    val hazardColor = if (highContrastMode) DangerCrimson else MaterialTheme.colorScheme.error
     val layoutDir = if (payload.language.isRtl) LayoutDirection.Rtl else LayoutDirection.Ltr
 
     CompositionLocalProvider(LocalLayoutDirection provides layoutDir) {
@@ -289,11 +293,15 @@ fun KitchenBackCard(
             }
             ChefPassportFrameCanvas(
                 accentColor = BrandSaffronAccent,
-                hazardColor = DangerCrimson,
+                hazardColor = hazardColor,
                 contentDesc = payload.emergencyHeadline,
                 modifier = canvasMod,
             )
-            KitchenBackCardBody(payload = payload, inkColor = inkColor)
+            KitchenBackCardBody(
+                payload = payload,
+                inkColor = inkColor,
+                hazardColor = hazardColor,
+            )
         }
     }
 }
@@ -302,17 +310,18 @@ fun KitchenBackCard(
 private fun KitchenBackCardBody(
     payload: ChefCardPayload,
     inkColor: Color,
+    hazardColor: Color,
 ) {
     Column(
         modifier = Modifier.fillMaxWidth().padding(22.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Icon(imageVector = Icons.Rounded.Warning, contentDescription = null, tint = DangerCrimson)
+            Icon(imageVector = Icons.Rounded.Warning, contentDescription = null, tint = hazardColor)
             Text(
                 text = payload.emergencyHeadline,
                 style = MaterialTheme.typography.titleLarge,
-                color = DangerCrimson,
+                color = hazardColor,
                 fontWeight = FontWeight.Bold,
                 modifier = Modifier.testTag("txt_kitchen_headline"),
             )
@@ -346,7 +355,7 @@ private fun KitchenBackCardBody(
             Text(
                 text = payload.customTriggers.joinToString(" · "),
                 style = MaterialTheme.typography.labelLarge,
-                color = DangerCrimson,
+                color = hazardColor,
             )
         }
         Text(
@@ -355,7 +364,7 @@ private fun KitchenBackCardBody(
             color = inkColor,
         )
         payload.crossContamRules.forEach { rule ->
-            CrossContamRuleRow(rule = rule, inkColor = inkColor)
+            CrossContamRuleRow(rule = rule, inkColor = inkColor, hazardColor = hazardColor)
         }
     }
 }
@@ -364,6 +373,7 @@ private fun KitchenBackCardBody(
 private fun CrossContamRuleRow(
     rule: CrossContaminationRule,
     inkColor: Color,
+    hazardColor: Color,
 ) {
     Row(
         modifier = Modifier.fillMaxWidth(),
@@ -372,7 +382,7 @@ private fun CrossContamRuleRow(
     ) {
         CrossContamWarningCanvasIcon(
             iconType = rule.iconType,
-            tintColor = DangerCrimson,
+            tintColor = hazardColor,
             modifier = Modifier.size(28.dp),
         )
         Text(
@@ -533,8 +543,10 @@ fun FullScreenChefCardOverlay(
         Column(
             modifier = Modifier
                 .fillMaxSize()
+                .statusBarsPadding()
+                .navigationBarsPadding()
                 .verticalScroll(rememberScrollState())
-                .padding(horizontal = 16.dp, vertical = 20.dp),
+                .padding(horizontal = 16.dp, vertical = 14.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
             Row(
