@@ -93,11 +93,12 @@ fun FlipChefCardDeck(
         modifier = modifier.fillMaxWidth(),
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
+        val faceRotation = if (rotation <= 90f) rotation else rotation - 180f
         Box(
             modifier = Modifier
                 .fillMaxWidth()
                 .graphicsLayer {
-                    rotationY = rotation
+                    rotationY = faceRotation
                     cameraDistance = 12f * density
                 }
                 .clip(RoundedCornerShape(24.dp))
@@ -113,12 +114,10 @@ fun FlipChefCardDeck(
                     highContrastMode = highContrastMode,
                 )
             } else {
-                Box(modifier = Modifier.graphicsLayer { rotationY = 180f }) {
-                    KitchenBackCard(
-                        payload = payload,
-                        highContrastMode = highContrastMode,
-                    )
-                }
+                KitchenBackCard(
+                    payload = payload,
+                    highContrastMode = highContrastMode,
+                )
             }
         }
 
