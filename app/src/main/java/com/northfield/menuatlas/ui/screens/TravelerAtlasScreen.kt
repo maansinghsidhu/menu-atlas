@@ -8,7 +8,7 @@ import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -36,7 +36,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -62,8 +62,8 @@ fun TravelerAtlasScreen(
     onImportCsv: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    var newProfileName by remember { mutableStateOf("") }
-    var customTriggersDraft by remember(uiState.activeProfile.id) {
+    var newProfileName by rememberSaveable { mutableStateOf("") }
+    var customTriggersDraft by rememberSaveable(uiState.activeProfile.id) {
         mutableStateOf(uiState.activeProfile.customTriggers.joinToString(", "))
     }
 
@@ -139,9 +139,9 @@ private fun AllergenAndTriggerSection(
         )
         Button(
             onClick = onSaveCustomTriggers,
-            modifier = Modifier.height(48.dp).testTag("btn_save_triggers"),
+            modifier = Modifier.heightIn(min = 48.dp).testTag("btn_save_triggers"),
         ) {
-            Text(stringResource(R.string.atlas_save_triggers))
+            Text(stringResource(R.string.atlas_save_triggers), maxLines = 2)
         }
     }
 }
@@ -195,12 +195,12 @@ private fun ProfileSelectorSection(
                 onClick = onCreateProfile,
                 enabled = newProfileName.isNotBlank(),
                 modifier = Modifier
-                    .height(48.dp)
+                    .heightIn(min = 48.dp)
                     .testTag("btn_create_profile"),
             ) {
                 Icon(Icons.Rounded.PersonAdd, contentDescription = null, modifier = Modifier.size(18.dp))
                 Spacer(modifier = Modifier.width(6.dp))
-                Text(stringResource(R.string.atlas_create_profile_cta))
+                Text(stringResource(R.string.atlas_create_profile_cta), maxLines = 2)
             }
         }
     }
@@ -309,7 +309,7 @@ private fun ExportBackupSection(
             onClick = onExportPdf,
             modifier = Modifier
                 .fillMaxWidth()
-                .height(48.dp)
+                .heightIn(min = 48.dp)
                 .testTag("btn_export_pdf"),
         ) {
             Icon(Icons.Rounded.PictureAsPdf, contentDescription = null, modifier = Modifier.size(18.dp))
@@ -324,23 +324,23 @@ private fun ExportBackupSection(
                 onClick = onExportCsv,
                 modifier = Modifier
                     .weight(1f)
-                    .height(48.dp)
+                    .heightIn(min = 48.dp)
                     .testTag("btn_export_csv"),
             ) {
                 Icon(Icons.Rounded.Upload, contentDescription = null, modifier = Modifier.size(18.dp))
                 Spacer(modifier = Modifier.width(6.dp))
-                Text(stringResource(R.string.atlas_export_csv_cta), maxLines = 1)
+                Text(stringResource(R.string.atlas_export_csv_cta), maxLines = 2)
             }
             OutlinedButton(
                 onClick = onImportCsv,
                 modifier = Modifier
                     .weight(1f)
-                    .height(48.dp)
+                    .heightIn(min = 48.dp)
                     .testTag("btn_import_csv"),
             ) {
                 Icon(Icons.Rounded.Download, contentDescription = null, modifier = Modifier.size(18.dp))
                 Spacer(modifier = Modifier.width(6.dp))
-                Text(stringResource(R.string.atlas_import_csv_cta), maxLines = 1)
+                Text(stringResource(R.string.atlas_import_csv_cta), maxLines = 2)
             }
         }
     }

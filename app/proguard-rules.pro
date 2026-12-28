@@ -18,8 +18,10 @@
 }
 
 # Room Database
--keep class * extends androidx.room.RoomDatabase
--keep @androidx.room.Entity class *
+-keep class * extends androidx.room.RoomDatabase {
+    <init>();
+}
+-keep @androidx.room.Entity class * { *; }
 -dontwarn androidx.room.paging.**
 
 # Google Play Billing v8

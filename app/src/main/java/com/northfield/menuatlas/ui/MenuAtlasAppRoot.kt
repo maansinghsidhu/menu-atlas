@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.imePadding
@@ -289,22 +290,28 @@ private fun MenuAtlasTopBar(
                         MaterialTheme.colorScheme.primaryContainer
                     },
                     shape = RoundedCornerShape(12.dp),
-                    modifier = Modifier.testTag("btn_tier_badge"),
+                    modifier = Modifier
+                        .defaultMinSize(minHeight = 48.dp)
+                        .testTag("btn_tier_badge"),
                 ) {
-                    Text(
-                        text = if (isPro) {
-                            stringResource(R.string.pro_badge_active)
-                        } else {
-                            stringResource(R.string.pro_badge_free)
-                        },
-                        style = MaterialTheme.typography.labelSmall,
-                        color = if (isPro) {
-                            MaterialTheme.colorScheme.onSecondaryContainer
-                        } else {
-                            MaterialTheme.colorScheme.onPrimaryContainer
-                        },
-                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 8.dp),
-                    )
+                    Box(
+                        contentAlignment = Alignment.Center,
+                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp),
+                    ) {
+                        Text(
+                            text = if (isPro) {
+                                stringResource(R.string.pro_badge_active)
+                            } else {
+                                stringResource(R.string.pro_badge_free)
+                            },
+                            style = MaterialTheme.typography.labelSmall,
+                            color = if (isPro) {
+                                MaterialTheme.colorScheme.onSecondaryContainer
+                            } else {
+                                MaterialTheme.colorScheme.onPrimaryContainer
+                            },
+                        )
+                    }
                 }
 
                 IconButton(
@@ -350,7 +357,7 @@ private fun AtlasDeckRail(
                 },
             ) {
                 Spacer(modifier = Modifier.width(2.dp))
-                Text(text = stringResource(labelRes), maxLines = 1)
+                Text(text = stringResource(labelRes), maxLines = 2)
             }
         }
     }

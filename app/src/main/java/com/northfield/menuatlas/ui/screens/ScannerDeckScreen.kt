@@ -25,6 +25,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -243,21 +244,21 @@ private fun ScannerInputControls(
         Button(
             onClick = onAnalyzeOffline,
             enabled = !uiState.isAnalyzing && uiState.menuDraftText.isNotBlank(),
-            modifier = Modifier.weight(1f).height(48.dp).testTag("btn_analyze_offline"),
+            modifier = Modifier.weight(1f).heightIn(min = 48.dp).testTag("btn_analyze_offline"),
         ) {
             Icon(Icons.Rounded.Search, contentDescription = null, modifier = Modifier.size(18.dp))
             Spacer(modifier = Modifier.width(6.dp))
-            Text(stringResource(R.string.scanner_analyze_offline_cta), maxLines = 1)
+            Text(stringResource(R.string.scanner_analyze_offline_cta), maxLines = 2)
         }
 
         OutlinedButton(
             onClick = onAnalyzeWithGemini,
             enabled = !uiState.isAnalyzing,
-            modifier = Modifier.weight(1f).height(48.dp).testTag("btn_analyze_gemini"),
+            modifier = Modifier.weight(1f).heightIn(min = 48.dp).testTag("btn_analyze_gemini"),
         ) {
             Icon(Icons.Rounded.AutoAwesome, contentDescription = null, modifier = Modifier.size(18.dp))
             Spacer(modifier = Modifier.width(6.dp))
-            Text(stringResource(R.string.scanner_analyze_ai_cta), maxLines = 1)
+            Text(stringResource(R.string.scanner_analyze_ai_cta), maxLines = 2)
         }
     }
 }

@@ -1,0 +1,36 @@
+appId: com.northfield.menuatlas
+---
+- launchApp:
+    clearState: true
+- tapOn:
+    id: "tab_scanner"
+- assertVisible:
+    id: "input_menu_text"
+- scrollUntilVisible:
+    element:
+      id: "chip_sample_izakaya"
+    direction: DOWN
+- tapOn:
+    id: "chip_sample_izakaya"
+- scrollUntilVisible:
+    element:
+      id: "btn_analyze_offline"
+    direction: DOWN
+- tapOn:
+    id: "btn_analyze_offline"
+- scrollUntilVisible:
+    element:
+      id: "card_dish_finding_0"
+    direction: DOWN
+- assertVisible:
+    id: "card_dish_finding_0"
+- takeScreenshot: "02-menu-scanner-results"
+- tapOn:
+    id: "card_dish_finding_0"
+- assertVisible:
+    id: "sheet_dish_inspector"
+- takeScreenshot: "02-dish-inspector-sheet"
+- tapOn:
+    id: "btn_save_dish_journal"
+- assertVisible:
+    id: "card_dish_finding_0"

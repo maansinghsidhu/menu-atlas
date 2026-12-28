@@ -1,0 +1,35 @@
+appId: com.northfield.menuatlas
+---
+- launchApp:
+    clearState: true
+- tapOn:
+    id: "btn_open_settings"
+- assertVisible:
+    id: "sheet_settings"
+- scrollUntilVisible:
+    element:
+      id: "switch_debug_pro_preview"
+    direction: DOWN
+- tapOn:
+    id: "switch_debug_pro_preview"
+- takeScreenshot: "03-settings-pro-preview"
+- pressKey: back
+- assertVisible:
+    id: "btn_tier_badge"
+- tapOn:
+    id: "tab_atlas"
+- assertVisible:
+    id: "input_new_profile"
+- scrollUntilVisible:
+    element:
+      id: "switch_group_matrix"
+    direction: DOWN
+- tapOn:
+    id: "switch_group_matrix"
+- takeScreenshot: "03-atlas-pro-group-matrix"
+- scrollUntilVisible:
+    element:
+      id: "btn_export_pdf"
+    direction: DOWN
+- assertVisible:
+    id: "btn_export_pdf"
