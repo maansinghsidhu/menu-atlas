@@ -1,8 +1,7 @@
 package com.northfield.menuatlas.ui.components
 
-import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloatAsState
-import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -82,10 +81,7 @@ fun FlipChefCardDeck(
     val haptics = LocalHapticFeedback.current
     val rotation by animateFloatAsState(
         targetValue = if (isFlipped) 180f else 0f,
-        animationSpec = spring(
-            dampingRatio = Spring.DampingRatioMediumBouncy,
-            stiffness = Spring.StiffnessMediumLow,
-        ),
+        animationSpec = tween(durationMillis = 240),
         label = "chefCardFlip",
     )
 
@@ -102,21 +98,25 @@ fun FlipChefCardDeck(
                     cameraDistance = 12f * density
                 }
                 .clip(RoundedCornerShape(24.dp))
-                .clickable {
-                    haptics.performHapticFeedback(HapticFeedbackType.LongPress)
-                    onFlip()
-                }
                 .testTag("canvas_flip_chef_card"),
         ) {
             if (rotation <= 90f) {
                 TravelerFrontCard(
                     payload = payload,
                     highContrastMode = highContrastMode,
+                    onCardTap = {
+                        haptics.performHapticFeedback(HapticFeedbackType.LongPress)
+                        onFlip()
+                    },
                 )
             } else {
                 KitchenBackCard(
                     payload = payload,
                     highContrastMode = highContrastMode,
+                    onCardTap = {
+                        haptics.performHapticFeedback(HapticFeedbackType.LongPress)
+                        onFlip()
+                    },
                 )
             }
         }
@@ -184,6 +184,7 @@ fun FlipChefCardDeck(
 private fun TravelerFrontCard(
     payload: ChefCardPayload,
     highContrastMode: Boolean,
+    onCardTap: () -> Unit = {},
 ) {
     val bgColor = if (highContrastMode) Color(0xFFFFFFFF) else MaterialTheme.colorScheme.surfaceVariant
     val inkColor = if (highContrastMode) Color(0xFF111111) else MaterialTheme.colorScheme.onSurface
@@ -194,7 +195,7 @@ private fun TravelerFrontCard(
             accentColor = accentColor,
             hazardColor = DangerCrimson,
             contentDesc = payload.emergencyHeadline,
-            modifier = Modifier.matchParentSize(),
+            modifier = Modifier.matchParentSize().clickable(onClick = onCardTap),
         )
         Column(
             modifier = Modifier.fillMaxWidth().padding(22.dp),
@@ -273,6 +274,7 @@ fun KitchenBackCard(
     payload: ChefCardPayload,
     highContrastMode: Boolean,
     modifier: Modifier = Modifier,
+    onCardTap: (() -> Unit)? = null,
 ) {
     val bgColor = if (highContrastMode) Color(0xFFFFFFFF) else MaterialTheme.colorScheme.surfaceContainerHigh
     val inkColor = if (highContrastMode) Color(0xFF000000) else MaterialTheme.colorScheme.onSurface
@@ -280,11 +282,16 @@ fun KitchenBackCard(
 
     CompositionLocalProvider(LocalLayoutDirection provides layoutDir) {
         Box(modifier = modifier.fillMaxWidth().background(bgColor)) {
+            val canvasMod = if (onCardTap != null) {
+                Modifier.matchParentSize().clickable(onClick = onCardTap)
+            } else {
+                Modifier.matchParentSize()
+            }
             ChefPassportFrameCanvas(
                 accentColor = BrandSaffronAccent,
                 hazardColor = DangerCrimson,
                 contentDesc = payload.emergencyHeadline,
-                modifier = Modifier.matchParentSize(),
+                modifier = canvasMod,
             )
             KitchenBackCardBody(payload = payload, inkColor = inkColor)
         }

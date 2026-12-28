@@ -2,7 +2,6 @@ package com.northfield.menuatlas
 
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
-import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
@@ -23,10 +22,9 @@ class MenuAtlasUiTest {
     fun flipChefCardAndOpenFullScreenOverlay() {
         composeRule.onNodeWithTag("canvas_flip_chef_card").assertIsDisplayed()
         composeRule.onNodeWithTag("btn_flip_chef_card").performScrollTo().performClick()
-        composeRule.mainClock.advanceTimeBy(1_500)
-        composeRule.waitForIdle()
-        composeRule.waitUntil(timeoutMillis = 5_000) {
-            composeRule.onAllNodesWithTag("txt_kitchen_headline").fetchSemanticsNodes().isNotEmpty()
+        repeat(20) {
+            composeRule.mainClock.advanceTimeByFrame()
+            composeRule.waitForIdle()
         }
         composeRule.onNodeWithTag("txt_kitchen_headline").performScrollTo().assertIsDisplayed()
 
