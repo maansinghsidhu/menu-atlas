@@ -2,6 +2,7 @@ package com.northfield.menuatlas
 
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
@@ -21,12 +22,17 @@ class MenuAtlasUiTest {
     @Test
     fun flipChefCardAndOpenFullScreenOverlay() {
         composeRule.onNodeWithTag("canvas_flip_chef_card").assertIsDisplayed()
-        composeRule.onNodeWithTag("btn_flip_chef_card").performClick()
-        composeRule.waitForIdle()
-        composeRule.onNodeWithTag("txt_kitchen_headline").assertIsDisplayed()
+        composeRule.onNodeWithTag("btn_flip_chef_card").performScrollTo().performClick()
+        composeRule.waitUntil(timeoutMillis = 5_000) {
+            composeRule.onAllNodesWithTag("txt_kitchen_headline").fetchSemanticsNodes().isNotEmpty()
+        }
+        composeRule.mainClock.advanceTimeBy(1_000)
+        composeRule.onNodeWithTag("txt_kitchen_headline").performScrollTo().assertIsDisplayed()
 
-        composeRule.onNodeWithTag("btn_fullscreen_chef_card").performClick()
-        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("btn_fullscreen_chef_card").performScrollTo().performClick()
+        composeRule.waitUntil(timeoutMillis = 5_000) {
+            composeRule.onAllNodesWithTag("fullscreen_chef_overlay").fetchSemanticsNodes().isNotEmpty()
+        }
         composeRule.onNodeWithTag("fullscreen_chef_overlay").assertIsDisplayed()
         composeRule.onNodeWithTag("btn_exit_fullscreen_chef").performClick()
         composeRule.waitForIdle()
@@ -42,7 +48,9 @@ class MenuAtlasUiTest {
         composeRule.waitForIdle()
 
         composeRule.onNodeWithTag("card_dish_finding_0").performScrollTo().performClick()
-        composeRule.waitForIdle()
+        composeRule.waitUntil(timeoutMillis = 5_000) {
+            composeRule.onAllNodesWithTag("sheet_dish_inspector").fetchSemanticsNodes().isNotEmpty()
+        }
 
         composeRule.onNodeWithTag("sheet_dish_inspector").assertIsDisplayed()
         composeRule.onNodeWithTag("btn_save_dish_journal").performClick()
@@ -52,7 +60,9 @@ class MenuAtlasUiTest {
     @Test
     fun toggleDebugProPreviewFromSettingsUpdatesTierBadge() {
         composeRule.onNodeWithTag("btn_open_settings").performClick()
-        composeRule.waitForIdle()
+        composeRule.waitUntil(timeoutMillis = 5_000) {
+            composeRule.onAllNodesWithTag("sheet_settings").fetchSemanticsNodes().isNotEmpty()
+        }
         composeRule.onNodeWithTag("sheet_settings").assertIsDisplayed()
         composeRule.onNodeWithTag("switch_debug_pro_preview").performScrollTo().performClick()
         composeRule.waitForIdle()
