@@ -1,0 +1,16 @@
+MenuAtlas est votre scanner de menus de restaurant hors-ligne et passeport de cartes d'allergie de voyage. Décodez des plats étrangers, repérez des bases culinaires cachées comme le dashi, le roux, le satay, le ghee et la sauce poisson, et affichez une carte de chef dans la langue locale en quelques secondes — sans aucun paywall sur les alertes de sécurité.
+
+FONCTIONNALITÉS GRATUITES ESSENTIELLES (100% HORS-LIGNE & SANS COMPTE)
+• Carte d'allergènes Flip-to-Chef : Retournez d'un toque entre votre résumé en anglais et une carte de cuisine à haut contraste en 26 langues (japonais, espagnol, français, italien, allemand, thaï, coréen, chinois, arabe, hindi et plus) avec des icônes de prévention de la contamination croisée.
+• Scanner CameraX & OCR multi-script hors-ligne : Scannez des menus papier ou collez du texte pour vérifier 14 allergènes majeurs et plus de 45 bases culinaires cachées avec détection des négations ("sans", "without", "nut-free").
+• Widget d'urgence sur l'écran d'accueil & Raccourci : Ouvrez votre carte de chef en plein écran directement depuis l'écran d'accueil en un geste.
+• Partage de carte en texte brut & Portefeuille : Partagez votre carte d'allergie avec vos proches ou les restaurateurs à tout moment.
+
+MENUATLAS PRO (MISE À NIVEAU OPTIONNELLE)
+• Décodeur multimodal Gemini 2.5 Flash : Lisez des menus étrangers stylisés, cursifs ou mal éclairés avec des explications sur les cuissons et les saveurs.
+• Matrice d'allergènes de groupe combinée : Scannez les menus par rapport à plusieurs profils de famille ou d'amis simultanément.
+• Pack PDF portefeuille imprimable & Journal des plats : Exportez des cartes PDF de poche et suivez les restaurants sûrs.
+• Synchronisation cloud optionnelle : Sauvegardez vos profils sur plusieurs appareils avec Google Sign-In.
+
+CONFIDENTIALITÉ AVANT TOUT
+Zéro publicité, zéro traqueur comportemental et zéro compte obligatoire. Les alertes de sécurité restent gratuites pour toujours.

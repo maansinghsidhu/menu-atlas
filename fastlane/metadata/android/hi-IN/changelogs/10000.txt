@@ -1,0 +1,1 @@
+Initial release of MenuAtlas for Hindi speakers: 14 major allergen alerts, offline camera OCR scanning, 26-language Chef Cards, and offline hidden culinary base detector.

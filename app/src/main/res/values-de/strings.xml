@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MenuAtlas</string>
+    <string name="app_tagline">Gericht-Decoder &amp; Atlas für schwere Allergene</string>
+    <string name="widget_name">Notfall-Chefkoch-Karte</string>
+    <string name="widget_description">Starten Sie Ihre Karte für schwere Allergene in Landessprache schnell direkt vom Startbildschirm.</string>
+    <string name="widget_tap_to_show">Tippen für Vollbild-Chefkochkarte</string>
+    <string name="widget_no_allergens">Keine schweren Allergene ausgewählt</string>
+    <string name="shortcut_chef_card_short">Chefkoch-Karte</string>
+    <string name="shortcut_chef_card_long">Allergenkarte für den Chefkoch anzeigen</string>
+
+    <!-- Navigation Deck Tabs -->
+    <string name="tab_chef_card">Chefkoch-Karte</string>
+    <string name="tab_scanner">Scanner</string>
+    <string name="tab_atlas">Atlas</string>
+    <string name="cd_settings">Einstellungen &amp; Cloud-Sync</string>
+    <string name="cd_pro_badge">MenuAtlas Pro</string>
+    <string name="cd_fullscreen_card">Vollbild-Chefkochkarte</string>
+    <string name="cd_flip_card">Karte umdrehen</string>
+    <string name="cd_share_card">Allergiekarte teilen</string>
+    <string name="cd_close">Schließen</string>
+
+    <!-- Chef Card Deck -->
+    <string name="chef_card_header">Pass für schwere Allergene</string>
+    <string name="chef_card_tap_hint">Tippen Sie auf die Karte, um zwischen Reise- und Küchenansicht zu wechseln</string>
+    <string name="chef_card_traveler_side">Reisenden-Zusammenfassung</string>
+    <string name="chef_card_kitchen_side">Küchenwarnung (%1$s)</string>
+    <string name="chef_card_select_language">Küchensprache</string>
+    <string name="chef_card_fullscreen_cta">Vollbild-Chefkochansicht</string>
+    <string name="chef_card_share_cta">Karte teilen</string>
+    <string name="chef_card_active_allergens_count" formatted="false">%1$d aktive Allergene</string>
+    <string name="chef_card_cross_contam_title">Regeln gegen Kreuzkontamination</string>
+    <string name="chef_card_empty_title">Wählen Sie mindestens ein Allergen aus</string>
+    <string name="chef_card_empty_body">Aktivieren Sie Ihre Auslöser im Atlas-Tab, damit Ihre Chefkochkarte die Küche präzise warnt.</string>
+    <string name="chef_card_exit_fullscreen">Vollbild beenden</string>
+    <string name="chef_card_high_contrast_label">Kontrastreicher Küchenmodus</string>
+
+    <!-- Scanner Deck -->
+    <string name="scanner_title">Menü-Allergen-Scanner</string>
+    <string name="scanner_subtitle">Offline-OCR + Erkennung versteckter kulinarischer Basen</string>
+    <string name="scanner_camera_cta">Menü mit Kamera scannen</string>
+    <string name="scanner_camera_permission_title">Kamerazugriff für Live-Menüscan erforderlich</string>
+    <string name="scanner_camera_permission_body">Gewähren Sie Kamerazugriff, um Papiermenüs offline zu lesen, oder fügen Sie Menütext unten ein.</string>
+    <string name="scanner_grant_camera">Kamera aktivieren</string>
+    <string name="scanner_paste_label">Menüzeilen einfügen oder eingeben</string>
+    <string name="scanner_paste_hint">z. B. Tonkotsu-Ramen mit Dashi-Brühe, knusprige Tempura-Schreibe, geröstetes Sesamöl</string>
+    <string name="scanner_restaurant_label">Name des Restaurants oder Cafés</string>
+    <string name="scanner_analyze_offline_cta">Menü offline analysieren</string>
+    <string name="scanner_analyze_ai_cta">Mit Gemini 2.5 Flash dekodieren</string>
+    <string name="scanner_sample_trattoria">Trattoria-Beispiel</string>
+    <string name="scanner_sample_izakaya">Izakaya-Beispiel</string>
+    <string name="scanner_sample_bistro">Bistro-Beispiel</string>
+    <string name="scanner_results_title">Gericht-Risiko-Inspektor</string>
+    <string name="scanner_results_empty">Scannen oder fügen Sie ein Menü ein, um versteckte Brühen, Marinaden und Verneinungen zu prüfen.</string>
+    <string name="scanner_verdict_safe">SICHER</string>
+    <string name="scanner_verdict_caution">VORSICHT</string>
+    <string name="scanner_verdict_danger">GEFAHR</string>
+    <string name="scanner_engine_offline">Offline-Atlas-Engine</string>
+    <string name="scanner_engine_ai_live">Gemini 2.5 Flash Live</string>
+    <string name="scanner_engine_ai_preview">Offline-Kulinarik-Vorschau</string>
+    <string name="scanner_hidden_bases_label">Versteckte kulinarische Basen</string>
+    <string name="scanner_negation_label">Sichere Verneinung erkannt</string>
+    <string name="scanner_save_to_journal">Im Gerichtsjournal speichern</string>
+    <string name="scanner_saved_toast">Gericht im Reisetagebuch gespeichert</string>
+    <string name="scanner_ocr_processing">Menütext wird offline gelesen…</string>
+    <string name="scanner_ocr_capture">Aufnehmen &amp; Lesen</string>
+    <string name="scanner_ocr_close">Kamera schließen</string>
+
+    <!-- Traveler Atlas Deck -->
+    <string name="atlas_profiles_title">Reisenden-Profile</string>
+    <string name="atlas_add_profile">Begleitprofil hinzufügen</string>
+    <string name="atlas_new_profile_hint">Name des Begleiters (z. B. Maya)</string>
+    <string name="atlas_create_profile_cta">Profil erstellen</string>
+    <string name="atlas_group_matrix_title">Kombinierte Gruppenmatrix</string>
+    <string name="atlas_group_matrix_pro">Pro führt mehrere Reiseauslöser für sicheres Scannen am Tisch zusammen.</string>
+    <string name="atlas_allergens_title">14 Hauptallergene</string>
+    <string name="atlas_custom_triggers_label">Benutzerdefinierte Auslöser (kommagetrennt)</string>
+    <string name="atlas_save_triggers">Auslöser speichern</string>
+    <string name="atlas_phrasebook_title">Offline-Küchen-Sprachführer</string>
+    <string name="atlas_journal_title">Gespeichertes Restaurant-Gerichtsjournal</string>
+    <string name="atlas_journal_empty">Noch keine Gerichte gespeichert. Speichern Sie geprüfte Gerichte im Scanner-Tab.</string>
+    <string name="atlas_export_pdf_cta">Wallet-PDF-Paket exportieren</string>
+    <string name="atlas_export_csv_cta">CSV-Backup exportieren</string>
+    <string name="atlas_import_csv_cta">CSV-Backup importieren</string>
+    <string name="atlas_pdf_exported">Wallet-PDF-Allergenpaket bereit zum Teilen</string>
+    <string name="atlas_csv_exported">Bereinigtes CSV-Backup bereit</string>
+    <string name="atlas_csv_imported" formatted="false">%1$d Profile sicher importiert</string>
+
+    <!-- Pro Paywall & Billing -->
+    <string name="pro_badge_free">KOSTENLOSE STUFE</string>
+    <string name="pro_badge_active">PRO AKTIV</string>
+    <string name="paywall_title">MenuAtlas Pro freischalten</string>
+    <string name="paywall_subtitle" formatted="false">Kostenlose Sicherheitswarnungen bleiben für immer 100% kostenlos. Upgrade für Gemini-Multimodal-Dekodierung, Gruppenmatrizen und PDF-Pakete.</string>
+    <string name="paywall_feature_ai">Gemini 2.5 Flash Menü-Dekodierer für gestylte &amp; schwach beleuchtete Menüs</string>
+    <string name="paywall_feature_family">Kombinierte Gruppen-Allergenmatrix für mehrere Reisende</string>
+    <string name="paywall_feature_pdf">Druckbare Wallet-PDF-Kartenpakete &amp; Reisetagebuch</string>
+    <string name="paywall_feature_sync">Verschlüsselte Cloud-Synchronisierung über mehrere Geräte hinweg</string>
+    <string name="paywall_plan_monthly">Monatskarte</string>
+    <string name="paywall_plan_yearly">Jahreskarte · Bester Wert</string>
+    <string name="paywall_plan_lifetime">Lebenslange Freischaltung</string>
+    <string name="paywall_price_monthly">4,99 $ / Mo.</string>
+    <string name="paywall_price_yearly">29,99 $ / Jahr</string>
+    <string name="paywall_price_lifetime">49,99 $ einmalig</string>
+    <string name="paywall_subscribe_cta">Mit Google Play fortfahren</string>
+    <string name="paywall_restore_cta">Käufe wiederherstellen</string>
+    <string name="paywall_pending_notice">Kauf wartet auf Bestätigung durch Google Play.</string>
+    <string name="paywall_billing_unavailable">Google Play Billing ist im Offline-/Vorschaumodus nicht verfügbar.</string>
+
+    <!-- Settings & Cloud Sync -->
+    <string name="settings_title">Atlas-Einstellungen &amp; Sync</string>
+    <string name="settings_appearance_section">Erscheinungsbild</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Hell</string>
+    <string name="settings_theme_dark">Dunkel</string>
+    <string name="settings_dynamic_color">Material You Dynamische Farbe</string>
+    <string name="settings_sync_section">Optionale Cloud-Synchronisierung</string>
+    <string name="settings_sync_subtitle" formatted="false">Kern-Scannen und Chefkoch-Karten funktionieren 100% offline. Nur zur Sicherung von Familienprofilen anmelden.</string>
+    <string name="settings_google_signin">Mit Google anmelden</string>
+    <string name="settings_signout">Abmelden</string>
+    <string name="settings_sync_now">Profile jetzt synchronisieren</string>
+    <string name="settings_signed_in_as" formatted="false">Angemeldet als %1$s</string>
+    <string name="settings_sync_offline_notice">Cloud-Sync pausiert (offline oder unkonfigurierte Vorschau).</string>
+    <string name="settings_pro_preview_title">Pro-Vorschau debuggen / testen</string>
+    <string name="settings_pro_preview_body">Schalten Sie Pro-Funktionen lokal für QA und Offline-Überprüfung ohne Play Store Billing um.</string>
+    <string name="settings_upgrade_cta">Pro-Pläne anzeigen</string>
+    <string name="settings_privacy_note">MenuAtlas verkauft niemals persönliche Ernährungsdaten und schränkt Notfall-Allergenwarnungen nicht ein.</string>
+
+    <!-- Allergen Names -->
+    <string name="allergen_peanuts">Erdnüsse</string>
+    <string name="allergen_tree_nuts">Schalenfrüchte / Nüsse</string>
+    <string name="allergen_milk">Milchprodukte / Milch</string>
+    <string name="allergen_eggs">Eier</string>
+    <string name="allergen_wheat">Weizen / Gluten</string>
+    <string name="allergen_soy">Soja</string>
+    <string name="allergen_fish">Fisch</string>
+    <string name="allergen_crustaceans">Krebstiere (Schalentiere)</string>
+    <string name="allergen_molluscs">Weichtiere</string>
+    <string name="allergen_sesame">Sesam</string>
+    <string name="allergen_mustard">Senf</string>
+    <string name="allergen_celery">Sellerie</string>
+    <string name="allergen_lupin">Lupinen</string>
+    <string name="allergen_sulphites">Sulfite</string>
+</resources>

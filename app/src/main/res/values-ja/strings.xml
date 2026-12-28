@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MenuAtlas</string>
+    <string name="app_tagline">料理デコーダー &amp; 重度アレルゲンアトラス</string>
+    <string name="widget_name">緊急シェフカード</string>
+    <string name="widget_description">ホーム画面から現地語の重度アレルゲンカードを素早く起動します。</string>
+    <string name="widget_tap_to_show">タップして全画面シェフカードを表示</string>
+    <string name="widget_no_allergens">重度アレルゲンが選択されていません</string>
+    <string name="shortcut_chef_card_short">シェフカード</string>
+    <string name="shortcut_chef_card_long">シェフアレルゲンカードを表示</string>
+
+    <!-- Navigation Deck Tabs -->
+    <string name="tab_chef_card">シェフカード</string>
+    <string name="tab_scanner">スキャナー</string>
+    <string name="tab_atlas">アトラス</string>
+    <string name="cd_settings">設定 &amp; クラウド同期</string>
+    <string name="cd_pro_badge">MenuAtlas Pro</string>
+    <string name="cd_fullscreen_card">全画面シェフカード</string>
+    <string name="cd_flip_card">カードを裏返す</string>
+    <string name="cd_share_card">アレルギーカードを共有</string>
+    <string name="cd_close">閉じる</string>
+
+    <!-- Chef Card Deck -->
+    <string name="chef_card_header">重度アレルゲンパスポート</string>
+    <string name="chef_card_tap_hint">カードをタップして旅行者ビューと厨房ビューを切り替え</string>
+    <string name="chef_card_traveler_side">旅行者概要</string>
+    <string name="chef_card_kitchen_side">厨房警告 (%1$s)</string>
+    <string name="chef_card_select_language">厨房の言語</string>
+    <string name="chef_card_fullscreen_cta">全画面シェフビュー</string>
+    <string name="chef_card_share_cta">カードを共有</string>
+    <string name="chef_card_active_allergens_count" formatted="false">有効なアレルゲン: %1$d個</string>
+    <string name="chef_card_cross_contam_title">交差汚染対策の調理ルール</string>
+    <string name="chef_card_empty_title">アレルゲンを1つ以上選択してください</string>
+    <string name="chef_card_empty_body">アトラスタブでトリガーを設定すると、シェフカードが厨房に正確に警告します。</string>
+    <string name="chef_card_exit_fullscreen">全画面を終了</string>
+    <string name="chef_card_high_contrast_label">高コントラスト厨房モード</string>
+
+    <!-- Scanner Deck -->
+    <string name="scanner_title">メニューアレルギースキャナー</string>
+    <string name="scanner_subtitle">オフラインOCR + 隠し出汁・隠し調味料検出</string>
+    <string name="scanner_camera_cta">カメラでメニューをスキャン</string>
+    <string name="scanner_camera_permission_title">メニューのスキャンにはカメラアクセスが必要です</string>
+    <string name="scanner_camera_permission_body">紙のメニューをオフラインで読み取るためにカメラを許可するか、以下にテキストを貼り付けてください。</string>
+    <string name="scanner_grant_camera">カメラを有効化</string>
+    <string name="scanner_paste_label">メニューの行を貼り付けまたは入力</string>
+    <string name="scanner_paste_hint">例: とんこつラーメン（出汁スープ、エビ天ぷら、焙煎ごま油）</string>
+    <string name="scanner_restaurant_label">レストランまたはカフェ名</string>
+    <string name="scanner_analyze_offline_cta">オフラインでメニューを分析</string>
+    <string name="scanner_analyze_ai_cta">Gemini 2.5 Flashで解読</string>
+    <string name="scanner_sample_trattoria">トラットリアのサンプル</string>
+    <string name="scanner_sample_izakaya">居酒屋のサンプル</string>
+    <string name="scanner_sample_bistro">ビストロのサンプル</string>
+    <string name="scanner_results_title">料理リスクインスペクター</string>
+    <string name="scanner_results_empty">メニューをスキャンまたは貼り付けて、隠しスープ、マリネ、否定表現を確認します。</string>
+    <string name="scanner_verdict_safe">安全</string>
+    <string name="scanner_verdict_caution">注意</string>
+    <string name="scanner_verdict_danger">危険</string>
+    <string name="scanner_engine_offline">オフラインアトラスエンジン</string>
+    <string name="scanner_engine_ai_live">Gemini 2.5 Flashライブ</string>
+    <string name="scanner_engine_ai_preview">オフライン料理プレビュー</string>
+    <string name="scanner_hidden_bases_label">隠し出汁・ベース</string>
+    <string name="scanner_negation_label">安全な否定表現を検出</string>
+    <string name="scanner_save_to_journal">料理ジャーナルに保存</string>
+    <string name="scanner_saved_toast">料理を旅行者ジャーナルに保存しました</string>
+    <string name="scanner_ocr_processing">オフラインでメニューテキストを読み取り中…</string>
+    <string name="scanner_ocr_capture">撮影 &amp; 読み取り</string>
+    <string name="scanner_ocr_close">カメラを閉じる</string>
+
+    <!-- Traveler Atlas Deck -->
+    <string name="atlas_profiles_title">旅行者プロフィール</string>
+    <string name="atlas_add_profile">同伴者プロフィールを追加</string>
+    <string name="atlas_new_profile_hint">同伴者の名前 (例: マヤ)</string>
+    <string name="atlas_create_profile_cta">プロフィールを作成</string>
+    <string name="atlas_group_matrix_title">統合グループマトリックス</string>
+    <string name="atlas_group_matrix_pro">Pro版では複数の旅行者のアレルゲンを統合して安全にスキャンできます。</string>
+    <string name="atlas_allergens_title">14大アレルゲン</string>
+    <string name="atlas_custom_triggers_label">カスタムトリガー (カンマ区切り)</string>
+    <string name="atlas_save_triggers">トリガーを保存</string>
+    <string name="atlas_phrasebook_title">オフライン厨房会話集</string>
+    <string name="atlas_journal_title">保存済みレストラン料理ジャーナル</string>
+    <string name="atlas_journal_empty">保存された料理はありません。スキャナータブから検査した料理を保存してください。</string>
+    <string name="atlas_export_pdf_cta">ウォレットPDFパックをエクスポート</string>
+    <string name="atlas_export_csv_cta">CSVバックアップをエクスポート</string>
+    <string name="atlas_import_csv_cta">CSVバックアップをインポート</string>
+    <string name="atlas_pdf_exported">ウォレットPDFアレルゲンパックの共有準備ができました</string>
+    <string name="atlas_csv_exported">サニタイズされたCSVバックアップの準備ができました</string>
+    <string name="atlas_csv_imported" formatted="false">%1$d個のプロフィールを安全にインポートしました</string>
+
+    <!-- Pro Paywall & Billing -->
+    <string name="pro_badge_free">無料プラン</string>
+    <string name="pro_badge_active">PRO有効</string>
+    <string name="paywall_title">MenuAtlas Proをアンロック</string>
+    <string name="paywall_subtitle" formatted="false">無料の安全警告は永遠に100%無料です。Geminiマルチモーダル解読、グループマトリックス、ウォレットPDFパックのためにアップグレードしてください。</string>
+    <string name="paywall_feature_ai">Gemini 2.5 Flash スタイリッシュ＆暗所メニューデコーダー</string>
+    <string name="paywall_feature_family">複数旅行者向け統合グループアレルゲンマトリックス</string>
+    <string name="paywall_feature_pdf">印刷可能なウォレットサイズPDFカードパック &amp; トリップジャーナル</string>
+    <string name="paywall_feature_sync">暗号化された複数デバイス間プロファイルクラウド同期</string>
+    <string name="paywall_plan_monthly">月額パス</string>
+    <string name="paywall_plan_yearly">年間パス · 最もお得</string>
+    <string name="paywall_plan_lifetime">永続アンロック</string>
+    <string name="paywall_price_monthly">¥750 / 月</string>
+    <string name="paywall_price_yearly">¥4,500 / 年</string>
+    <string name="paywall_price_lifetime">¥7,500 一回払い</string>
+    <string name="paywall_subscribe_cta">Google Playで続行</string>
+    <string name="paywall_restore_cta">購入を復元</string>
+    <string name="paywall_pending_notice">Google Playからの購入確認を待っています。</string>
+    <string name="paywall_billing_unavailable">オフライン/プレビューモードではGoogle Play課金を利用できません。</string>
+
+    <!-- Settings & Cloud Sync -->
+    <string name="settings_title">アトラス設定 &amp; 同期</string>
+    <string name="settings_appearance_section">外観</string>
+    <string name="settings_theme_system">システム</string>
+    <string name="settings_theme_light">ライト</string>
+    <string name="settings_theme_dark">ダーク</string>
+    <string name="settings_dynamic_color">Material You ダイナミックカラー</string>
+    <string name="settings_sync_section">オプショナル・クラウド同期</string>
+    <string name="settings_sync_subtitle" formatted="false">コアスキャンとシェフカードは100%オフラインで動作します。家族のプロファイルのバックアップ時のみサインインしてください。</string>
+    <string name="settings_google_signin">Googleでサインイン</string>
+    <string name="settings_signout">サインアウト</string>
+    <string name="settings_sync_now">今すぐプロフィールを同期</string>
+    <string name="settings_signed_in_as" formatted="false">%1$s としてサインイン中</string>
+    <string name="settings_sync_offline_notice">クラウド同期が一時停止しています (オフラインまたはプロビジョニングされていないプレビュー)。</string>
+    <string name="settings_pro_preview_title">デバッグ / Proプレビューテスト</string>
+    <string name="settings_pro_preview_body">Playストア課金なしでQAやオフライン検証のためにPro機能をローカルで切り替えます。</string>
+    <string name="settings_upgrade_cta">Proプランを表示</string>
+    <string name="settings_privacy_note">MenuAtlasは個人の食事データを販売したり、緊急アレルギー警告に制限をかけたりすることはありません。</string>
+
+    <!-- Allergen Names -->
+    <string name="allergen_peanuts">落花生 (ピーナッツ)</string>
+    <string name="allergen_tree_nuts">ナッツ類</string>
+    <string name="allergen_milk">乳製品 / 牛乳</string>
+    <string name="allergen_eggs">卵</string>
+    <string name="allergen_wheat">小麦 / グルテン</string>
+    <string name="allergen_soy">大豆</string>
+    <string name="allergen_fish">魚</string>
+    <string name="allergen_crustaceans">甲殻類 (エビ・カニ)</string>
+    <string name="allergen_molluscs">軟体動物 (貝類)</string>
+    <string name="allergen_sesame">ごま</string>
+    <string name="allergen_mustard">マスタード (からし)</string>
+    <string name="allergen_celery">セロリ</string>
+    <string name="allergen_lupin">ルピナス</string>
+    <string name="allergen_sulphites">亜硫酸塩</string>
+</resources>

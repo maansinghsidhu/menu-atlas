@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:shortcutId="show_chef_card"
+        android:shortcutLongLabel="@string/shortcut_chef_card_long"
+        android:shortcutShortLabel="@string/shortcut_chef_card_short">
+        <intent
+            android:action="com.northfield.menuatlas.action.SHOW_CHEF_CARD"
+            android:targetClass="com.northfield.menuatlas.MainActivity"
+            android:targetPackage="com.northfield.menuatlas" />
+    </shortcut>
+</shortcuts>

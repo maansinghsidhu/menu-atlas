@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MenuAtlas</string>
+    <string name="app_tagline">مفكك تشفير الأطباق وأطلس الحساسية</string>
+    <string name="widget_name">بطاقة الطاهي للطوارئ</string>
+    <string name="widget_description">أطلق بطاقة الحساسية الشديدة بلغتك الأصلية بسرعة من الشاشة الرئيسية.</string>
+    <string name="widget_tap_to_show">انقر لعرض بطاقة الطاهي بملء الشاشة</string>
+    <string name="widget_no_allergens">لم يتم اختيار مسببات حساسية</string>
+    <string name="shortcut_chef_card_short">بطاقة الطاهي</string>
+    <string name="shortcut_chef_card_long">عرض بطاقة حساسية الطاهي</string>
+
+    <!-- Navigation Deck Tabs -->
+    <string name="tab_chef_card">بطاقة الطاهي</string>
+    <string name="tab_scanner">المسح الضوئي</string>
+    <string name="tab_atlas">الأطلس</string>
+    <string name="cd_settings">الإعدادات والمزامنة السحابية</string>
+    <string name="cd_pro_badge">MenuAtlas Pro</string>
+    <string name="cd_fullscreen_card">بطاقة الطاهي بملء الشاشة</string>
+    <string name="cd_flip_card">قلب البطاقة</string>
+    <string name="cd_share_card">مشاركة بطاقة الحساسية</string>
+    <string name="cd_close">إغلاق</string>
+
+    <!-- Chef Card Deck -->
+    <string name="chef_card_header">جواز سفر الحساسية الشديدة</string>
+    <string name="chef_card_tap_hint">انقر على البطاقة للتبديل بين وضع المسافر والمطبخ</string>
+    <string name="chef_card_traveler_side">ملخص المسافر</string>
+    <string name="chef_card_kitchen_side">تحذير المطبخ (%1$s)</string>
+    <string name="chef_card_select_language">لغة المطبخ</string>
+    <string name="chef_card_fullscreen_cta">عرض الطاهي بملء الشاشة</string>
+    <string name="chef_card_share_cta">مشاركة البطاقة</string>
+    <string name="chef_card_active_allergens_count" formatted="false">%1$d مسببات حساسية نشطة</string>
+    <string name="chef_card_cross_contam_title">قواعد تحضير منع التلوث المتبادل</string>
+    <string name="chef_card_empty_title">اختر مسبب حساسية واحد على الأقل</string>
+    <string name="chef_card_empty_body">قم بتبديل مسببات الحساسية الخاصة بك في علامة التبويب الأطلس لكي تحذر بطاقة الطاهي المطابخ بدقة.</string>
+    <string name="chef_card_exit_fullscreen">الخروج من ملء الشاشة</string>
+    <string name="chef_card_high_contrast_label">وضع المطبخ عالي التباين</string>
+
+    <!-- Scanner Deck -->
+    <string name="scanner_title">مسح مسببات حساسية القائمة</string>
+    <string name="scanner_subtitle">التعرف الضوئي دون إنترنت + كاشف قواعد الطهي الخفية</string>
+    <string name="scanner_camera_cta">مسح القائمة بالكاميرا</string>
+    <string name="scanner_camera_permission_title">مطلوب إذن الكاميرا لمسح القائمة المباشر</string>
+    <string name="scanner_camera_permission_body">امنح إذن الكاميرا لقراءة القوائم الورقية دون إنترنت، أو الصق نص القائمة أدناه.</string>
+    <string name="scanner_grant_camera">تمكين الكاميرا</string>
+    <string name="scanner_paste_label">الصق أو اكتب خطوط القائمة</string>
+    <string name="scanner_paste_hint">مثال: رامين تونكوتسو مع مرق داشي، روبيان تمبورا مقرمش، زيت سمسم محمص</string>
+    <string name="scanner_restaurant_label">اسم المطعم أو المقهاى</string>
+    <string name="scanner_analyze_offline_cta">تحليل القائمة بدون إنترنت</string>
+    <string name="scanner_analyze_ai_cta">فك التشفير بواسطة Gemini 2.5 Flash</string>
+    <string name="scanner_sample_trattoria">عينة تراتوريا</string>
+    <string name="scanner_sample_izakaya">عينة إزاكايا</string>
+    <string name="scanner_sample_bistro">عينة بيسترو</string>
+    <string name="scanner_results_title">فاحص مخاطر الأطباق</string>
+    <string name="scanner_results_empty">امسح أو الصق أي قائمة لفحص المرق المخفي والتوابل وعبارات النفي.</string>
+    <string name="scanner_verdict_safe">آمن</string>
+    <string name="scanner_verdict_caution">تنبيه</string>
+    <string name="scanner_verdict_danger">خطر</string>
+    <string name="scanner_engine_offline">محرك الأطلس بدون إنترنت</string>
+    <string name="scanner_engine_ai_live">Gemini 2.5 Flash مباشر</string>
+    <string name="scanner_engine_ai_preview">معاينة الطهي بدون إنترنت</string>
+    <string name="scanner_hidden_bases_label">قواعد الطهي الخفية</string>
+    <string name="scanner_negation_label">تم اكتشاف نفي آمن</string>
+    <string name="scanner_save_to_journal">حفظ في سجل الأطباق</string>
+    <string name="scanner_saved_toast">تم حفظ الطبق في سجل المسافر</string>
+    <string name="scanner_ocr_processing">قراءة نص القائمة بدون إنترنت…</string>
+    <string name="scanner_ocr_capture">التقاط وقراءة</string>
+    <string name="scanner_ocr_close">إغلاق الكاميرا</string>
+
+    <!-- Traveler Atlas Deck -->
+    <string name="atlas_profiles_title">ملفات تعريف المسافرين</string>
+    <string name="atlas_add_profile">إضافة ملف تعريف المرافق</string>
+    <string name="atlas_new_profile_hint">اسم المرافق (مثال: مايا)</string>
+    <string name="atlas_create_profile_cta">إنشاء ملف تعريف</string>
+    <string name="atlas_group_matrix_title">مصفوفة المجموعة المشتركة</string>
+    <string name="atlas_group_matrix_pro">دمج ميزات Pro لعدة مسافرين للمسح الآمن على الطاولة.</string>
+    <string name="atlas_allergens_title">14 مسبباً رئيسياً للحساسية</string>
+    <string name="atlas_custom_triggers_label">محفزات مخصصة (مفصولة بفواصل)</string>
+    <string name="atlas_save_triggers">حفظ المحفزات</string>
+    <string name="atlas_phrasebook_title">كتاب عبارات المطبخ بدون إنترنت</string>
+    <string name="atlas_journal_title">سجل أطباق المطاعم المحفوظة</string>
+    <string name="atlas_journal_empty">لا توجد أطباق محفوظة بعد. احفظ الأطباق مفحوصة من علامة التبويب الماسح.</string>
+    <string name="atlas_export_pdf_cta">تصدير حزمة PDF للمحفظة</string>
+    <string name="atlas_export_csv_cta">تصدير نسخة احتياطية CSV</string>
+    <string name="atlas_import_csv_cta">استيراد نسخة احتياطية CSV</string>
+    <string name="atlas_pdf_exported">حزمة بطاقات PDF الخاصة بالحساسية جاهزة للمشاركة</string>
+    <string name="atlas_csv_exported">النسخة الاحتياطية CSV جاهزة</string>
+    <string name="atlas_csv_imported" formatted="false">تم استيراد %1$d ملفات تعريف بأمان</string>
+
+    <!-- Pro Paywall & Billing -->
+    <string name="pro_badge_free">الطبقة المجانية</string>
+    <string name="pro_badge_active">ميزات PRO مفعلة</string>
+    <string name="paywall_title">فتح MenuAtlas Pro</string>
+    <string name="paywall_subtitle" formatted="false">تنبيهات السلامة المجانية تظل مجانية بنسبة 100% للأبد. قم بالترقية لفك التشفير المتعدد الوسائط ومصفوفات المجموعات وحزم PDF.</string>
+    <string name="paywall_feature_ai">فك تشفير القوائم المظلمة أو المزخرفة عبر Gemini 2.5 Flash</string>
+    <string name="paywall_feature_family">مصفوفة حساسية المجموعة المشتركة لعدة مسافرين</string>
+    <string name="paywall_feature_pdf">حزمة بطاقات PDF بحجم المحفظة ويوميات الرحلة قابلة للطباعة</string>
+    <string name="paywall_feature_sync">مزامنة سحابية مشفرة لملفات التعريف عبر أجهزة متعددة</string>
+    <string name="paywall_plan_monthly">مرور شهري</string>
+    <string name="paywall_plan_yearly">مرور سنوي · القيمة الأفضل</string>
+    <string name="paywall_plan_lifetime">فتح مدى الحياة</string>
+    <string name="paywall_price_monthly">4.99 دولار / شهرياً</string>
+    <string name="paywall_price_yearly">29.99 دولار / سنوياً</string>
+    <string name="paywall_price_lifetime">49.99 دولار مرة واحدة</string>
+    <string name="paywall_subscribe_cta">المتابعة باستخدام Google Play</string>
+    <string name="paywall_restore_cta">استعادة المشتريات</string>
+    <string name="paywall_pending_notice">شراء قيد انتظار التأكيد من Google Play.</string>
+    <string name="paywall_billing_unavailable">فوترة Google Play غير متوفرة في وضع عدم الاتصال / المعاينة.</string>
+
+    <!-- Settings & Cloud Sync -->
+    <string name="settings_title">إعدادات الأطلس والمزامنة</string>
+    <string name="settings_appearance_section">المظهر</string>
+    <string name="settings_theme_system">النظام</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_dark">داكن</string>
+    <string name="settings_dynamic_color">لون Material You الديناميكي</string>
+    <string name="settings_sync_section">المزامنة السحابية الاختيارية</string>
+    <string name="settings_sync_subtitle" formatted="false">يعمل المسح الأساسي وبطاقات الطهاة بدون إنترنت 100%. سجّل الدخول فقط للنسخ الاحتياطي لملفات العائلة.</string>
+    <string name="settings_google_signin">تسجيل الدخول باستخدام Google</string>
+    <string name="settings_signout">تسجيل الخروج</string>
+    <string name="settings_sync_now">مزامنة الملفات الآن</string>
+    <string name="settings_signed_in_as" formatted="false">تم تسجيل الدخول باسم %1$s</string>
+    <string name="settings_sync_offline_notice">تم إيقاف المزامنة السحابية مؤقتاً (بدون إنترنت أو معاينة غير مفعلة).</string>
+    <string name="settings_pro_preview_title">تصحيح / اختبار معاينة Pro</string>
+    <string name="settings_pro_preview_body">تبديل ميزات Pro محلياً لاختبار الجودة والتحقق منها بدون فوترة متجر Google Play.</string>
+    <string name="settings_upgrade_cta">عرض خطط Pro</string>
+    <string name="settings_privacy_note">لا يبيع MenuAtlas أبداً بيانات النظام الغذائي الشخصية ولا يحجب تنبيهات الحساسية الطارئة.</string>
+
+    <!-- Allergen Names -->
+    <string name="allergen_peanuts">الفول السوداني</string>
+    <string name="allergen_tree_nuts">المكسرات الشجرية</string>
+    <string name="allergen_milk">منتجات الألبان / الحليب</string>
+    <string name="allergen_eggs">البيض</string>
+    <string name="allergen_wheat">القمح / الغلوتين</string>
+    <string name="allergen_soy">الصويا</string>
+    <string name="allergen_fish">الأسماك</string>
+    <string name="allergen_crustaceans">المحاريات (القشريات)</string>
+    <string name="allergen_molluscs">الرخويات</string>
+    <string name="allergen_sesame">السمسم</string>
+    <string name="allergen_mustard">الخردل</string>
+    <string name="allergen_celery">الكرفس</string>
+    <string name="allergen_lupin">الترمس</string>
+    <string name="allergen_sulphites">الكبريتيت</string>
+</resources>

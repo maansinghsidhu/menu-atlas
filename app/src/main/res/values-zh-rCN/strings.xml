@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MenuAtlas</string>
+    <string name="app_tagline">菜品解码器 &amp; 严重过敏原图谱</string>
+    <string name="widget_name">紧急主厨卡片</string>
+    <string name="widget_description">从主屏幕快速启动本地语言严重过敏原卡片。</string>
+    <string name="widget_tap_to_show">点击查看全屏主厨卡片</string>
+    <string name="widget_no_allergens">未选择严重过敏原</string>
+    <string name="shortcut_chef_card_short">主厨卡片</string>
+    <string name="shortcut_chef_card_long">显示主厨过敏原卡片</string>
+
+    <!-- Navigation Deck Tabs -->
+    <string name="tab_chef_card">主厨卡片</string>
+    <string name="tab_scanner">扫描器</string>
+    <string name="tab_atlas">过敏原图谱</string>
+    <string name="cd_settings">设置 &amp; 云同步</string>
+    <string name="cd_pro_badge">MenuAtlas Pro</string>
+    <string name="cd_fullscreen_card">全屏主厨卡片</string>
+    <string name="cd_flip_card">翻转卡片</string>
+    <string name="cd_share_card">分享过敏卡片</string>
+    <string name="cd_close">关闭</string>
+
+    <!-- Chef Card Deck -->
+    <string name="chef_card_header">严重过敏原护照</string>
+    <string name="chef_card_tap_hint">点击卡片可在旅行者视图和后厨视图之间切换</string>
+    <string name="chef_card_traveler_side">旅行者摘要</string>
+    <string name="chef_card_kitchen_side">后厨警示 (%1$s)</string>
+    <string name="chef_card_select_language">后厨语言</string>
+    <string name="chef_card_fullscreen_cta">全屏主厨视图</string>
+    <string name="chef_card_share_cta">分享卡片</string>
+    <string name="chef_card_active_allergens_count" formatted="false">已激活 %1$d 个过敏原</string>
+    <string name="chef_card_cross_contam_title">交叉污染准备规范</string>
+    <string name="chef_card_empty_title">请至少选择一个过敏原</string>
+    <string name="chef_card_empty_body">在图谱标签页中切换您的过敏原，以便主厨卡片准确向餐厅后厨发出警告。</string>
+    <string name="chef_card_exit_fullscreen">退出全屏</string>
+    <string name="chef_card_high_contrast_label">高对比度后厨模式</string>
+
+    <!-- Scanner Deck -->
+    <string name="scanner_title">菜单过敏原扫描器</string>
+    <string name="scanner_subtitle">离线 OCR + 隐藏烹饪底料检测器</string>
+    <string name="scanner_camera_cta">用相机扫描菜单</string>
+    <string name="scanner_camera_permission_title">实时菜单扫描需要相机权限</string>
+    <string name="scanner_camera_permission_body">授予相机访问权限以离线阅读纸质菜单，或在下方粘贴菜单文本。</string>
+    <string name="scanner_grant_camera">启用相机</string>
+    <string name="scanner_paste_label">粘贴或输入菜单行</string>
+    <string name="scanner_paste_hint">例如：日式豚骨拉面配高汤、酥脆天妇罗虾、焙煎芝麻油</string>
+    <string name="scanner_restaurant_label">餐厅或咖啡馆名称</string>
+    <string name="scanner_analyze_offline_cta">离线分析菜单</string>
+    <string name="scanner_analyze_ai_cta">使用 Gemini 2.5 Flash 解码</string>
+    <string name="scanner_sample_trattoria">小酒馆示例</string>
+    <string name="scanner_sample_izakaya">居酒屋示例</string>
+    <string name="scanner_sample_bistro">法式餐馆示例</string>
+    <string name="scanner_results_title">菜品风险检查器</string>
+    <string name="scanner_results_empty">扫描或粘贴任何菜单以检查隐藏高汤、腌料和否定短语。</string>
+    <string name="scanner_verdict_safe">安全</string>
+    <string name="scanner_verdict_caution">注意</string>
+    <string name="scanner_verdict_danger">危险</string>
+    <string name="scanner_engine_offline">离线图谱引擎</string>
+    <string name="scanner_engine_ai_live">Gemini 2.5 Flash 实时</string>
+    <string name="scanner_engine_ai_preview">离线烹饪预览</string>
+    <string name="scanner_hidden_bases_label">隐藏烹饪底料</string>
+    <string name="scanner_negation_label">检测到安全否定短语</string>
+    <string name="scanner_save_to_journal">保存至菜品日志</string>
+    <string name="scanner_saved_toast">已将菜品保存至旅行者日志</string>
+    <string name="scanner_ocr_processing">正在离线读取菜单文本…</string>
+    <string name="scanner_ocr_capture">拍摄 &amp; 读取</string>
+    <string name="scanner_ocr_close">关闭相机</string>
+
+    <!-- Traveler Atlas Deck -->
+    <string name="atlas_profiles_title">旅行者档案</string>
+    <string name="atlas_add_profile">添加同伴档案</string>
+    <string name="atlas_new_profile_hint">同伴姓名（例如：玛雅）</string>
+    <string name="atlas_create_profile_cta">创建档案</string>
+    <string name="atlas_group_matrix_title">组合群组矩阵</string>
+    <string name="atlas_group_matrix_pro">Pro 版合并多个旅行者的过敏原，实现安心同桌点餐。</string>
+    <string name="atlas_allergens_title">14 大主要过敏原</string>
+    <string name="atlas_custom_triggers_label">自定义过敏原（逗号分隔）</string>
+    <string name="atlas_save_triggers">保存过敏原</string>
+    <string name="atlas_phrasebook_title">离线后厨短语手册</string>
+    <string name="atlas_journal_title">已保存的餐厅菜品日志</string>
+    <string name="atlas_journal_empty">暂无保存的菜品。请从扫描器标签页保存检查过的菜品。</string>
+    <string name="atlas_export_pdf_cta">导出卡包 PDF 套装</string>
+    <string name="atlas_export_csv_cta">导出 CSV 备份</string>
+    <string name="atlas_import_csv_cta">导入 CSV 备份</string>
+    <string name="atlas_pdf_exported">钱包 PDF 过敏原卡包已准备好分享</string>
+    <string name="atlas_csv_exported">脱敏 CSV 备份已准备就绪</string>
+    <string name="atlas_csv_imported" formatted="false">已安全导入 %1$d 个档案</string>
+
+    <!-- Pro Paywall & Billing -->
+    <string name="pro_badge_free">免费版</string>
+    <string name="pro_badge_active">PRO 已激活</string>
+    <string name="paywall_title">解锁 MenuAtlas Pro</string>
+    <string name="paywall_subtitle" formatted="false">免费安全警示将永远保持 100% 免费。升级即可解锁 Gemini 多模态解码、群组矩阵和钱包 PDF 套装。</string>
+    <string name="paywall_feature_ai">Gemini 2.5 Flash 精美 &amp; 暗光环境菜单解码器</string>
+    <string name="paywall_feature_family">多旅行者组合群组过敏原矩阵</string>
+    <string name="paywall_feature_pdf">可打印的钱包尺寸 PDF 卡片包 &amp; 旅行日志</string>
+    <string name="paywall_feature_sync">加密的多设备档案云同步</string>
+    <string name="paywall_plan_monthly">月度通行证</string>
+    <string name="paywall_plan_yearly">年度通行证 · 超值推荐</string>
+    <string name="paywall_plan_lifetime">终身买断</string>
+    <string name="paywall_price_monthly">¥38.00 / 月</string>
+    <string name="paywall_price_yearly">¥198.00 / 年</string>
+    <string name="paywall_price_lifetime">¥328.00 买断</string>
+    <string name="paywall_subscribe_cta">通过 Google Play 继续</string>
+    <string name="paywall_restore_cta">恢复购买</string>
+    <string name="paywall_pending_notice">购买正在等待 Google Play 确认。</string>
+    <string name="paywall_billing_unavailable">离线/预览模式下不可用 Google Play 计费。</string>
+
+    <!-- Settings & Cloud Sync -->
+    <string name="settings_title">图谱设置 &amp; 同步</string>
+    <string name="settings_appearance_section">外观</string>
+    <string name="settings_theme_system">跟随系统</string>
+    <string name="settings_theme_light">浅色</string>
+    <string name="settings_theme_dark">深色</string>
+    <string name="settings_dynamic_color">Material You 动态取色</string>
+    <string name="settings_sync_section">可选云同步</string>
+    <string name="settings_sync_subtitle" formatted="false">核心扫描和主厨卡片 100% 离线运行。仅在备份家人档案时登录。</string>
+    <string name="settings_google_signin">使用 Google 登录</string>
+    <string name="settings_signout">退出登录</string>
+    <string name="settings_sync_now">立即同步档案</string>
+    <string name="settings_signed_in_as" formatted="false">已登录为 %1$s</string>
+    <string name="settings_sync_offline_notice">云同步已暂停（离线或未配置的预览版）。</string>
+    <string name="settings_pro_preview_title">调试 / Pro 预览测试</string>
+    <string name="settings_pro_preview_body">在本地切换 Pro 功能以进行 QA 和离线验证，无需 Play 商店计费。</string>
+    <string name="settings_upgrade_cta">查看 Pro 方案</string>
+    <string name="settings_privacy_note">MenuAtlas 绝不出售个人饮食数据，也绝不对紧急过敏原警示设置付费墙。</string>
+
+    <!-- Allergen Names -->
+    <string name="allergen_peanuts">花生</string>
+    <string name="allergen_tree_nuts">坚果类</string>
+    <string name="allergen_milk">乳制品 / 牛奶</string>
+    <string name="allergen_eggs">蛋类</string>
+    <string name="allergen_wheat">小麦 / 面筋</string>
+    <string name="allergen_soy">大豆</string>
+    <string name="allergen_fish">鱼类</string>
+    <string name="allergen_crustaceans">甲壳类（虾蟹）</string>
+    <string name="allergen_molluscs">软体动物（贝类）</string>
+    <string name="allergen_sesame">芝麻</string>
+    <string name="allergen_mustard">芥末（黄芥末）</string>
+    <string name="allergen_celery">西芹</string>
+    <string name="allergen_lupin">羽扇豆</string>
+    <string name="allergen_sulphites">亚硫酸盐</string>
+</resources>

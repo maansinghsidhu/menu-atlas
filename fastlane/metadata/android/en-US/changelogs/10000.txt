@@ -1,0 +1,5 @@
+Initial release of MenuAtlas v1.0.0:
+- Interactive Flip-to-Chef severe allergen card in 26 languages with cross-contamination icons
+- Offline CameraX + multi-script ML Kit menu scanner with hidden culinary base & negation engine
+- Home Screen Glance Emergency Allergen Widget & 'Show Chef Card' app shortcut
+- Optional Pro: Gemini 2.5 Flash stylized menu decoder, group allergen matrix, wallet PDF pack & cloud sync

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MenuAtlas</string>
+    <string name="app_tagline">요리 해독기 &amp; 중증 알레르겐 아틀라스</string>
+    <string name="widget_name">긴급 셰프 카드</string>
+    <string name="widget_description">홈 화면에서 현지어 중증 알레르겐 카드를 빠르게 실행하세요.</string>
+    <string name="widget_tap_to_show">전체 화면 셰프 카드를 보려면 탭하세요</string>
+    <string name="widget_no_allergens">선택된 중증 알레르겐이 없습니다</string>
+    <string name="shortcut_chef_card_short">셰프 카드</string>
+    <string name="shortcut_chef_card_long">셰프 알레르겐 카드 보기</string>
+
+    <!-- Navigation Deck Tabs -->
+    <string name="tab_chef_card">셰프 카드</string>
+    <string name="tab_scanner">스캐너</string>
+    <string name="tab_atlas">아틀라스</string>
+    <string name="cd_settings">설정 &amp; 클라우드 동기화</string>
+    <string name="cd_pro_badge">MenuAtlas Pro</string>
+    <string name="cd_fullscreen_card">전체 화면 셰프 카드</string>
+    <string name="cd_flip_card">카드 뒤집기</string>
+    <string name="cd_share_card">알레르기 카드 공유</string>
+    <string name="cd_close">닫기</string>
+
+    <!-- Chef Card Deck -->
+    <string name="chef_card_header">중증 알레르겐 패스포트</string>
+    <string name="chef_card_tap_hint">카드를 탭하여 여행자 뷰와 주방 뷰를 전환하세요</string>
+    <string name="chef_card_traveler_side">여행자 요약</string>
+    <string name="chef_card_kitchen_side">주방 경고 (%1$s)</string>
+    <string name="chef_card_select_language">주방 언어</string>
+    <string name="chef_card_fullscreen_cta">전체 화면 셰프 뷰</string>
+    <string name="chef_card_share_cta">카드 공유</string>
+    <string name="chef_card_active_allergens_count" formatted="false">활성 알레르겐 %1$d개</string>
+    <string name="chef_card_cross_contam_title">교차 오염 방지 조리 규칙</string>
+    <string name="chef_card_empty_title">알레르겐을 하나 이상 선택하세요</string>
+    <string name="chef_card_empty_body">아틀라스 탭에서 유발 원인을 토글하면 셰프 카드가 주방에 정확하게 경고합니다.</string>
+    <string name="chef_card_exit_fullscreen">전체 화면 종료</string>
+    <string name="chef_card_high_contrast_label">고대비 주방 모드</string>
+
+    <!-- Scanner Deck -->
+    <string name="scanner_title">메뉴 알레르기 스캐너</string>
+    <string name="scanner_subtitle">오프라인 OCR + 숨겨진 조리 베이스 감지기</string>
+    <string name="scanner_camera_cta">카메라로 메뉴 스캔</string>
+    <string name="scanner_camera_permission_title">라이브 메뉴 스캔을 위한 카메라 권한 필요</string>
+    <string name="scanner_camera_permission_body">오프라인으로 종이 메뉴를 읽으려면 카메라 접근을 허용하거나 아래에 메뉴 텍스트를 붙여넣으세요.</string>
+    <string name="scanner_grant_camera">카메라 활성화</string>
+    <string name="scanner_paste_label">메뉴 줄 붙여넣기 또는 입력</string>
+    <string name="scanner_paste_hint">예: 돈코츠 라멘 (다시 육수, 바삭한 텐푸라 새우, 구운 참기름)</string>
+    <string name="scanner_restaurant_label">식당 또는 카페 이름</string>
+    <string name="scanner_analyze_offline_cta">오프라인 메뉴 분석</string>
+    <string name="scanner_analyze_ai_cta">Gemini 2.5 Flash로 해독</string>
+    <string name="scanner_sample_trattoria">트라토리아 샘플</string>
+    <string name="scanner_sample_izakaya">이자카야 샘플</string>
+    <string name="scanner_sample_bistro">비스트로 샘플</string>
+    <string name="scanner_results_title">요리 위험 인스펙터</string>
+    <string name="scanner_results_empty">메뉴를 스캔하거나 붙여넣어 숨겨진 육수, 마리네이드, 부정 표현을 검사하세요.</string>
+    <string name="scanner_verdict_safe">안전</string>
+    <string name="scanner_verdict_caution">주의</string>
+    <string name="scanner_verdict_danger">위험</string>
+    <string name="scanner_engine_offline">오프라인 아틀라스 엔진</string>
+    <string name="scanner_engine_ai_live">Gemini 2.5 Flash 라이브</string>
+    <string name="scanner_engine_ai_preview">오프라인 요리 미리보기</string>
+    <string name="scanner_hidden_bases_label">숨겨진 조리 베이스</string>
+    <string name="scanner_negation_label">안전한 부정 표현 감지됨</string>
+    <string name="scanner_save_to_journal">요리 저널에 저장</string>
+    <string name="scanner_saved_toast">여행자 저널에 요리가 저장되었습니다</string>
+    <string name="scanner_ocr_processing">오프라인 메뉴 텍스트 읽는 중…</string>
+    <string name="scanner_ocr_capture">촬영 &amp; 읽기</string>
+    <string name="scanner_ocr_close">카메라 닫기</string>
+
+    <!-- Traveler Atlas Deck -->
+    <string name="atlas_profiles_title">여행자 프로필</string>
+    <string name="atlas_add_profile">동행자 프로필 추가</string>
+    <string name="atlas_new_profile_hint">동행자 이름 (예: 마야)</string>
+    <string name="atlas_create_profile_cta">프로필 생성</string>
+    <string name="atlas_group_matrix_title">통합 그룹 매트릭스</string>
+    <string name="atlas_group_matrix_pro">Pro 버전은 테이블 안전 스캔을 위해 여러 여행자의 유발 원인을 병합합니다.</string>
+    <string name="atlas_allergens_title">14대 주요 알레르겐</string>
+    <string name="atlas_custom_triggers_label">사용자 정의 유발 원인 (쉼표로 구분)</string>
+    <string name="atlas_save_triggers">유발 원인 저장</string>
+    <string name="atlas_phrasebook_title">오프라인 주방 회화집</string>
+    <string name="atlas_journal_title">저장된 레스토랑 요리 저널</string>
+    <string name="atlas_journal_empty">저장된 요리가 없습니다. 스캐너 탭에서 검사한 요리를 저장하세요.</string>
+    <string name="atlas_export_pdf_cta">지갑 PDF 팩 내보내기</string>
+    <string name="atlas_export_csv_cta">CSV 백업 내보내기</string>
+    <string name="atlas_import_csv_cta">CSV 백업 가져오기</string>
+    <string name="atlas_pdf_exported">공유할 지갑 PDF 알레르겐 팩 준비 완료</string>
+    <string name="atlas_csv_exported">정리된 CSV 백업 준비 완료</string>
+    <string name="atlas_csv_imported" formatted="false">%1$d개의 프로필을 안전하게 가져왔습니다</string>
+
+    <!-- Pro Paywall & Billing -->
+    <string name="pro_badge_free">무료 티어</string>
+    <string name="pro_badge_active">PRO 활성화됨</string>
+    <string name="paywall_title">MenuAtlas Pro 잠금 해제</string>
+    <string name="paywall_subtitle" formatted="false">무료 안전 경고는 영원히 100% 무료입니다. Gemini 멀티모달 해독, 그룹 매트릭스, 지갑 PDF 팩을 위해 업그레이드하세요.</string>
+    <string name="paywall_feature_ai">Gemini 2.5 Flash 스타일리시 &amp; 저조도 메뉴 해독기</string>
+    <string name="paywall_feature_family">다중 여행자 통합 그룹 알레르겐 매트릭스</string>
+    <string name="paywall_feature_pdf">인쇄 가능한 지갑 크기 PDF 카드 팩 &amp; 트립 저널</string>
+    <string name="paywall_feature_sync">암호화된 멀티 디바이스 프로필 클라우드 동기화</string>
+    <string name="paywall_plan_monthly">월간 패스</string>
+    <string name="paywall_plan_yearly">연간 패스 · 가장 경제적</string>
+    <string name="paywall_plan_lifetime">평생 이용권</string>
+    <string name="paywall_price_monthly">₩6,500 / 월</string>
+    <string name="paywall_price_yearly">₩39,000 / 년</string>
+    <string name="paywall_price_lifetime">₩65,000 일시불</string>
+    <string name="paywall_subscribe_cta">Google Play로 계속하기</string>
+    <string name="paywall_restore_cta">구매 복원</string>
+    <string name="paywall_pending_notice">Google Play에서 구매 확인 대기 중입니다.</string>
+    <string name="paywall_billing_unavailable">오프라인/미리보기 모드에서는 Google Play 결제를 이용할 수 없습니다.</string>
+
+    <!-- Settings & Cloud Sync -->
+    <string name="settings_title">아틀라스 설정 &amp; 동기화</string>
+    <string name="settings_appearance_section">외관</string>
+    <string name="settings_theme_system">시스템</string>
+    <string name="settings_theme_light">라이트</string>
+    <string name="settings_theme_dark">다크</string>
+    <string name="settings_dynamic_color">Material You 다이나믹 컬러</string>
+    <string name="settings_sync_section">선택적 클라우드 동기화</string>
+    <string name="settings_sync_subtitle" formatted="false">핵심 스캔과 셰프 카드는 100% 오프라인으로 작동합니다. 가족 프로필을 백업할 때만 로그인하세요.</string>
+    <string name="settings_google_signin">Google로 로그인</string>
+    <string name="settings_signout">로그아웃</string>
+    <string name="settings_sync_now">지금 프로필 동기화</string>
+    <string name="settings_signed_in_as" formatted="false">%1$s(으)로 로그인됨</string>
+    <string name="settings_sync_offline_notice">클라우드 동기화 일시 중지됨 (오프라인 또는 프로비저닝되지 않은 미리보기).</string>
+    <string name="settings_pro_preview_title">디버그 / Pro 미리보기 테스트</string>
+    <string name="settings_pro_preview_body">Play 스토어 결제 없이 QA 및 오프라인 검증을 위해 로컬에서 Pro 기능을 토글하세요.</string>
+    <string name="settings_upgrade_cta">Pro 플랜 보기</string>
+    <string name="settings_privacy_note">MenuAtlas는 개인 식단 데이터를 판매하거나 긴급 알레르기 경고를 제한하지 않습니다.</string>
+
+    <!-- Allergen Names -->
+    <string name="allergen_peanuts">땅콩</string>
+    <string name="allergen_tree_nuts">견과류</string>
+    <string name="allergen_milk">유제품 / 우유</string>
+    <string name="allergen_eggs">달걀</string>
+    <string name="allergen_wheat">밀 / 글루텐</string>
+    <string name="allergen_soy">대두 (콩)</string>
+    <string name="allergen_fish">생선</string>
+    <string name="allergen_crustaceans">갑각류 (새우·게)</string>
+    <string name="allergen_molluscs">연체동물 (조개류)</string>
+    <string name="allergen_sesame">참깨</string>
+    <string name="allergen_mustard">머스터드 (겨자)</string>
+    <string name="allergen_celery">셀러리</string>
+    <string name="allergen_lupin">루핀</string>
+    <string name="allergen_sulphites">아황산염</string>
+</resources>

@@ -1,0 +1,16 @@
+MenuAtlas è il tuo scanner offline per allergeni nei menu dei ristoranti e passaporto digitale per intolleranze alimentari in viaggio. Decodifica piatti stranieri, individua basi culinarie nascoste come dashi, roux, satay, ghee e salsa di pesce, e mostra una scheda chef in lingua nativa a schermo intero in pochi secondi, senza paywall sugli avvisi di sicurezza.
+
+CARATTERISTICHE PRINCIPALI GRATUITE (100% OFFLINE & SENZA REGISTRAZIONE)
+• Scheda Allergeni Flip-to-Chef: Tocca per girare tra il riepilogo in inglese e una scheda cucina ad alto contrasto in 26 lingue (italiano, giapponese, spagnolo, francese, tedesco, tailandese, coreano, cinese, arabo, hindi e altre) con icone di preparazione chiare per la contaminazione crociata.
+• Scanner OCR Offline CameraX & Multi-Script: Scansiona menu cartacei o incolla il testo dei piatti per verificare 14 allergeni principali e oltre 45 basi culinarie nascoste con riconoscimento delle negazioni ("senza", "sans", "sin").
+• Widget d'Emergenza e Collegamento Rapido: Apri la tua scheda chef a schermo intero direttamente dalla schermata iniziale con un solo tocco.
+• Condivisione Semplice: Condividi la tua scheda di viaggio con accompagnatori o ristoratori in qualsiasi momento.
+
+MENUATLAS PRO (AGGIORNAMENTO FACOLTATIVO)
+• Decodificatore Multimodale Gemini 2.5 Flash: Leggi menu stilizzati, in corsivo o in scarsa illuminazione con dettagli sui metodi di cottura e profili di sapore.
+• Matrice Allergeni di Gruppo Combinata: Scansiona i menu confrontandoli simultaneamente con più profili di familiari o compagni di viaggio.
+• Pacchetto PDF Stampabile & Diario Piatti: Esporta schede in formato portafoglio e tieni traccia dei ristoranti sicuri.
+• Sincronizzazione Cloud Facoltativa: Esegui il backup dei profili su più dispositivi con Google Sign-In.
+
+PRIVACY AL PRIMO POSTO
+Zero pubblicità, zero tracker comportamentali e nessun account obbligatorio. Gli avvisi di sicurezza rimangono gratuiti per sempre.

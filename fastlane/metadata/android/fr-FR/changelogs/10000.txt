@@ -1,0 +1,1 @@
+Première version de MenuAtlas Pro avec scanner hors-ligne, carte de chef en 26 langues, support Gemini 2.5 Flash et synchronisation Google Play Billing.

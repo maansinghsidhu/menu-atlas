@@ -1,0 +1,16 @@
+MenuAtlas adalah pemindai alergen menu restoran offline dan paspor kartu alergi perjalanan Anda untuk pelancong internasional, keluarga, dan pengunjung dengan alergi makanan parah. Dekode hidangan asing, temukan dasar kuliner tersembunyi seperti dashi, roux, satay, ghee, dan kecap ikan, serta tampilkan Kartu Koki bahasa asli layar penuh dalam hitungan detik—dengan nol paywall pada peringatan keselamatan.
+
+FITUR GRATIS UTAMA (100% OFFLINE & TANPA DINDING PENDAFTARAN)
+• Kartu Alergen Asli Flip-to-Chef: Ketuk untuk membalik antara ringkasan bahasa Inggris Anda dan kartu dapur kontras tinggi dalam 26 bahasa (Jepang, Spanyol, Prancis, Italia, Jerman, Thai, Korea, Mandarin, Arab, Hindi, dan lainnya) dengan ikon persiapan kontaminasi silang yang jelas.
+• Pemindai OCR Multi-Skrip + CameraX Offline: Pindai menu kertas atau tempel teks hidangan untuk memeriksa 14 alergen utama dan 45+ dasar kuliner tersembunyi dengan kesadaran negosiasi ("tanpa", "sans", "sin").
+• Widget Darurat Glance Layar Beranda & Pintasan Aplikasi: Buka Kartu Koki Layar Penuh Anda langsung dari layar beranda dalam satu ketukan.
+• Berbagi Kartu Teks & Dompet: Bagikan kartu alergi perjalanan Anda dengan teman perjalanan atau tuan rumah kapan saja.
+
+MENUATLAS PRO (PENINGKATAN OPSIONAL)
+• Dekoder Multimodal Gemini 2.5 Flash: Baca menu asing yang bergaya, bersambung, atau remang-remang dengan rincian metode memasak dan profil rasa.
+• Matriks Alergen Grup Gabungan: Pindai menu terhadap beberapa profil keluarga atau pendamping secara bersamaan.
+• Paket PDF Dompet yang Dapat Dicetak & Jurnal Hidangan: Ekspor kartu PDF berukuran saku dan lacak restoran aman.
+• Sinkronisasi Cloud Opsional: Cadangkan profil di berbagai perangkat dengan Google Sign-In.
+
+UTamAKAN PRIVASI
+Nol iklan, nol pelacak iklan pihak ketiga, dan nol akun paksa. Peringatan keselamatan tetap gratis selamanya.
