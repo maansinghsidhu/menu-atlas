@@ -173,6 +173,7 @@ dependencies {
     implementation(libs.kotlinx.serialization.json)
     implementation(libs.kotlinx.coroutines.android)
     implementation(libs.kotlinx.coroutines.play.services)
+    implementation(libs.guava)
 
     implementation(libs.androidx.camera.core)
     implementation(libs.androidx.camera.camera2)
